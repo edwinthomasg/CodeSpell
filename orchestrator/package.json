@@ -1,0 +1,12 @@
+{
+  "name": "dead-code-orchestrator",
+  "version": "2.0.0",
+  "description": "Node.js orchestrator for VB.NET dead code analysis via Roslyn",
+  "main": "index.js",
+  "scripts": {
+    "analyze": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

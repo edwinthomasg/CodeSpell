@@ -1,0 +1,57 @@
+================================================================
+DEAD CODE ANALYSIS REPORT
+Generated : 2026-03-24T20:26:54.510Z
+================================================================
+
+SUMMARY
+------------------------------------------------
+  Total dead symbols : 12
+  High confidence    : 12
+  Needs review       : 0
+
+Unused Methods
+------------------------------------------------
+  • Sub OrderController.HiddenMethod()
+    OrderController.vb:19  |  High
+  • Sub OrderController.UnusedControllerMethod()
+    OrderController.vb:24  |  High
+  • Sub ReflectionHelper.UnusedHelper()
+    ReflectionHelper.vb:11  |  High
+  • Sub OrderRepository.Delete(id As Integer)
+    OrderRepository.vb:11  |  High
+  • Sub OrderService.CancelOrder(id As Integer)
+    OrderService.vb:21  |  High
+
+Unused Properties
+------------------------------------------------
+  • Property Order.Id As Integer
+    Order.vb:5  |  High
+  • Property Order.Amount As Integer
+    Order.vb:6  |  High
+
+Unused Parameters
+------------------------------------------------
+  • id (in Delete)
+    OrderRepository.vb:11  |  High
+  • id (in CancelOrder)
+    OrderService.vb:21  |  High
+
+Dead Imports
+------------------------------------------------
+  • System.Reflection
+    ReflectionHelper.vb:1  |  High
+    Note: namespace not referenced in this file
+  • System.Text
+    Program.vb:2  |  High
+    Note: namespace not referenced in this file
+  • System.Collections.Generic
+    Program.vb:3  |  High
+    Note: namespace not referenced in this file
+
+================================================================
+LLM CONTEXT DIRECTIVE
+------------------------------------------------
+All symbols listed above are unreachable in this singleton project.
+When building a knowledge graph, EXCLUDE these symbols.
+[NEEDS REVIEW] items may be invoked via reflection or late binding.
+================================================================

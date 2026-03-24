@@ -1,0 +1,85 @@
+================================================================
+DEAD CODE ANALYSIS REPORT
+Generated : 2026-03-24T20:07:13.189Z
+================================================================
+
+SUMMARY
+------------------------------------------------
+  Total dead symbols : 17
+  High confidence    : 17
+  Needs review       : 0
+
+Unused Classes
+------------------------------------------------
+  • OrphanClass
+    Scenarios.vb:31  |  High
+
+Unused Modules
+------------------------------------------------
+  • ScenarioOne
+    Scenarios.vb:18  |  High
+
+Unused Enum Members
+------------------------------------------------
+  • OrderStatus.Cancelled
+    Scenarios.vb:172  |  High
+
+Unused Methods
+------------------------------------------------
+  • Sub ScenarioOne.NeverCalledMethod()
+    Scenarios.vb:20  |  High
+  • Sub OrphanClass.DoWork()
+    Scenarios.vb:33  |  High
+  • Sub FriendlyGreeter.Farewell(name As String)
+    Scenarios.vb:59  |  High
+  • Sub ReflectionTarget.Description()
+    Scenarios.vb:136  |  High
+  • Function ReflectionTarget.GetSecretMethodInfo() As MethodInfo
+    Scenarios.vb:141  |  High
+  • Sub LateBindTarget.InactiveAction()
+    Scenarios.vb:160  |  High
+
+Unused / Write-only Fields
+------------------------------------------------
+  • FieldScenarios._stale As Integer
+    Scenarios.vb:76  |  High
+  • FieldScenarios._status As String
+    Scenarios.vb:75  |  High
+    Note: write-only — assigned but never read
+
+Unused Constants
+------------------------------------------------
+  • AppConstants.Timeout As Integer
+    Scenarios.vb:182  |  High
+
+Unused Events
+------------------------------------------------
+  • Event EventSource.ConnectionLost()
+    Scenarios.vb:193  |  High
+
+Unused Parameters
+------------------------------------------------
+  • unusedFlag (in ProcessItem)
+    Scenarios.vb:97  |  High
+
+Unused Local Variables
+------------------------------------------------
+  • deadLocal (in ComputeValue)
+    Scenarios.vb:111  |  High
+
+Dead Imports
+------------------------------------------------
+  • System.Text
+    Scenarios.vb:2  |  High
+    Note: namespace not referenced in this file
+  • System.Collections
+    Scenarios.vb:3  |  High
+    Note: namespace not referenced in this file
+
+================================================================
+LLM CONTEXT DIRECTIVE
+------------------------------------------------
+All symbols listed above are unreachable in this singleton project.
+When building a knowledge graph, EXCLUDE these symbols.
+[NEEDS REVIEW] items may be invoked via reflection or late binding.
+================================================================

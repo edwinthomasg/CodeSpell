@@ -1,0 +1,65 @@
+================================================================
+DEAD CODE ANALYSIS REPORT
+Generated : 2026-03-24T20:11:06.361Z
+================================================================
+
+SUMMARY
+------------------------------------------------
+  Total dead symbols : 11
+  High confidence    : 11
+  Needs review       : 0
+
+Unused Classes
+------------------------------------------------
+  • Helper
+    Program.vb:31  |  High
+
+Unused Modules
+------------------------------------------------
+  • Constants
+    Program.vb:44  |  High
+
+Unused Enums
+------------------------------------------------
+  • Status
+    Program.vb:38  |  High
+
+Unused Enum Members
+------------------------------------------------
+  • Status.Active
+    Program.vb:39  |  High
+  • Status.Inactive
+    Program.vb:40  |  High
+
+Unused Methods
+------------------------------------------------
+  • Function Program.Subtract(a As Integer, b As Integer) As Integer
+    Program.vb:19  |  High
+  • Sub Program.Sample()
+    Program.vb:24  |  High
+  • Sub Helper.DoWork()
+    Program.vb:32  |  High
+
+Unused Constants
+------------------------------------------------
+  • Constants.AppName As String
+    Program.vb:45  |  High
+
+Unused Local Variables
+------------------------------------------------
+  • x (in Sample)
+    Program.vb:25  |  High
+
+Dead Imports
+------------------------------------------------
+  • System.Text
+    Program.vb:2  |  High
+    Note: namespace not referenced in this file
+
+================================================================
+LLM CONTEXT DIRECTIVE
+------------------------------------------------
+All symbols listed above are unreachable in this singleton project.
+When building a knowledge graph, EXCLUDE these symbols.
+[NEEDS REVIEW] items may be invoked via reflection or late binding.
+================================================================
