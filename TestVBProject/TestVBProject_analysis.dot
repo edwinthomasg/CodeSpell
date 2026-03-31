@@ -1,0 +1,114 @@
+digraph VBDependencyGraph {
+    rankdir=LR;
+    node [shape=box, style=filled, fontname="Helvetica"];
+    edge [fontname="Helvetica", fontsize=10];
+
+    subgraph cluster_0 {
+        label="IUserRepository.vb";
+        style=dashed;
+        color=gray;
+        "TestVBProject.IUserRepository" [label="IUserRepository", fillcolor="#E6E6FA", shape=ellipse];
+    }
+
+    subgraph cluster_1 {
+        label="Program.vb";
+        style=dashed;
+        color=gray;
+        subgraph cluster_2 {
+            label="Program";
+            style=solid;
+            color=darkblue;
+            fontcolor=darkblue;
+            "TestVBProject.Program" [label="Program", fillcolor="#B0C4DE", shape=box];
+            "TestVBProject.Program.Main(System.String())" [label="Main()", fillcolor="#90EE90", shape=box];
+        }
+    }
+
+    subgraph cluster_3 {
+        label="User.vb";
+        style=dashed;
+        color=gray;
+        subgraph cluster_4 {
+            label="User";
+            style=solid;
+            color=darkblue;
+            fontcolor=darkblue;
+            "TestVBProject.User" [label="User", fillcolor="#ADD8E6", shape=box];
+            "TestVBProject.User.Id As System.Int32" [label="Id", fillcolor="#D4E6F1", shape=box];
+            "TestVBProject.User.Name As System.String" [label="Name", fillcolor="#D4E6F1", shape=box];
+            "TestVBProject.User.Email As System.String" [label="Email", fillcolor="#D4E6F1", shape=box];
+        }
+    }
+
+    subgraph cluster_5 {
+        label="UserRepository.vb";
+        style=dashed;
+        color=gray;
+        subgraph cluster_6 {
+            label="UserRepository";
+            style=solid;
+            color=darkblue;
+            fontcolor=darkblue;
+            "TestVBProject.UserRepository" [label="UserRepository", fillcolor="#ADD8E6", shape=box];
+            "TestVBProject.UserRepository.GetById(System.Int32) As TestVBProject.User" [label="GetById()", fillcolor="#87CEEB", shape=box];
+            "TestVBProject.UserRepository.Add(TestVBProject.User)" [label="Add()", fillcolor="#87CEEB", shape=box];
+            "TestVBProject.UserRepository.Remove(System.Int32)" [label="Remove()", fillcolor="#87CEEB", shape=box];
+            "TestVBProject.UserRepository._users As System.Collections.Generic.List(Of TestVBProject.User)" [label="_users", fillcolor="#D5F5E3", shape=box];
+        }
+    }
+
+    subgraph cluster_7 {
+        label="UserService.vb";
+        style=dashed;
+        color=gray;
+        subgraph cluster_8 {
+            label="UserService";
+            style=solid;
+            color=darkblue;
+            fontcolor=darkblue;
+            "TestVBProject.UserService" [label="UserService", fillcolor="#ADD8E6", shape=box];
+            "TestVBProject.UserService.GetUser(System.Int32) As TestVBProject.User" [label="GetUser()", fillcolor="#87CEEB", shape=box];
+            "TestVBProject.UserService.CreateUser(System.String, System.String)" [label="CreateUser()", fillcolor="#87CEEB", shape=box];
+            "TestVBProject.UserService.New(TestVBProject.IUserRepository)" [label=".ctor()", fillcolor="#87CEEB", shape=box];
+            "TestVBProject.UserService._repo As TestVBProject.IUserRepository" [label="_repo", fillcolor="#D5F5E3", shape=box];
+        }
+    }
+
+
+    "TestVBProject.Program.Main(System.String())" -> "TestVBProject.UserService.CreateUser(System.String, System.String)" [label="calls", color=blue];
+    "TestVBProject.Program" -> "TestVBProject.UserService" [label="uses", style=dotted, color=gray];
+    "TestVBProject.Program.Main(System.String())" -> "TestVBProject.UserService.GetUser(System.Int32) As TestVBProject.User" [label="calls", color=blue];
+    "TestVBProject.Program.Main(System.String())" -> "System.Console.WriteLine(System.String)" [label="calls", color=blue];
+    "TestVBProject.Program" -> "System.Console" [label="uses", style=dotted, color=gray];
+    "TestVBProject.Program.Main(System.String())" -> "TestVBProject.User.Name As System.String" [label="reads", color=teal];
+    "TestVBProject.Program" -> "TestVBProject.User" [label="uses", style=dotted, color=gray];
+    "TestVBProject.Program.Main(System.String())" -> "TestVBProject.UserRepository.New()" [label="calls", color=blue];
+    "TestVBProject.Program" -> "TestVBProject.UserRepository" [label="uses", style=dotted, color=gray];
+    "TestVBProject.Program.Main(System.String())" -> "TestVBProject.UserService.New(TestVBProject.IUserRepository)" [label="calls", color=blue];
+    "TestVBProject.Program.Main(System.String())" -> "local:Program.vb:3:repo" [label="declares", style=dotted, color=brown];
+    "TestVBProject.Program.Main(System.String())" -> "local:Program.vb:4:service" [label="declares", style=dotted, color=brown];
+    "TestVBProject.Program.Main(System.String())" -> "local:Program.vb:8:user" [label="declares", style=dotted, color=brown];
+    "TestVBProject.Program.Main(System.String())" -> "service" [label="reads", color=teal];
+    "TestVBProject.UserRepository" -> "TestVBProject.IUserRepository" [label="implements", style=dashed, color=purple];
+    "TestVBProject.UserRepository.GetById(System.Int32) As TestVBProject.User" -> "System.Collections.Generic.IEnumerable(Of TestVBProject.User).FirstOrDefault(System.Func(Of TestVBProject.User, System.Boolean)) As TestVBProject.User" [label="calls", color=blue];
+    "TestVBProject.UserRepository" -> "System.Linq.Enumerable" [label="uses", style=dotted, color=gray];
+    "TestVBProject.UserRepository.GetById(System.Int32) As TestVBProject.User" -> "TestVBProject.User.Id As System.Int32" [label="reads", color=teal];
+    "TestVBProject.UserRepository" -> "TestVBProject.User" [label="uses", style=dotted, color=gray];
+    "TestVBProject.UserRepository.Add(TestVBProject.User)" -> "System.Collections.Generic.List(Of TestVBProject.User).Add(TestVBProject.User)" [label="calls", color=blue];
+    "TestVBProject.UserRepository" -> "System.Collections.Generic.List(Of TestVBProject.User)" [label="uses", style=dotted, color=gray];
+    "TestVBProject.UserRepository.Remove(System.Int32)" -> "TestVBProject.UserRepository.GetById(System.Int32) As TestVBProject.User" [label="calls", color=blue];
+    "TestVBProject.UserRepository.Remove(System.Int32)" -> "System.Collections.Generic.List(Of TestVBProject.User).Remove(TestVBProject.User) As System.Boolean" [label="calls", color=blue];
+    "TestVBProject.UserRepository.Remove(System.Int32)" -> "local:UserRepository.vb:15:user" [label="declares", style=dotted, color=brown];
+    "TestVBProject.UserRepository.GetById(System.Int32) As TestVBProject.User" -> "TestVBProject.User" [label="returns", style=dashed, color=orange];
+    "TestVBProject.UserService.GetUser(System.Int32) As TestVBProject.User" -> "TestVBProject.IUserRepository.GetById(System.Int32) As TestVBProject.User" [label="calls", color=blue];
+    "TestVBProject.UserService" -> "TestVBProject.IUserRepository" [label="uses", style=dotted, color=gray];
+    "TestVBProject.UserService.CreateUser(System.String, System.String)" -> "TestVBProject.IUserRepository.Add(TestVBProject.User)" [label="calls", color=blue];
+    "TestVBProject.UserService.CreateUser(System.String, System.String)" -> "TestVBProject.User.Name As System.String" [label="writes", color=red];
+    "TestVBProject.UserService" -> "TestVBProject.User" [label="uses", style=dotted, color=gray];
+    "TestVBProject.UserService.CreateUser(System.String, System.String)" -> "TestVBProject.User.Email As System.String" [label="writes", color=red];
+    "TestVBProject.UserService.CreateUser(System.String, System.String)" -> "TestVBProject.User.New()" [label="calls", color=blue];
+    "TestVBProject.UserService" -> "TestVBProject.IUserRepository" [label="injects (repo)", style=bold, color=darkgreen];
+    "TestVBProject.UserService.New(TestVBProject.IUserRepository)" -> "TestVBProject.UserService._repo As TestVBProject.IUserRepository" [label="writes", color=red];
+    "TestVBProject.UserService.CreateUser(System.String, System.String)" -> "local:UserService.vb:13:user" [label="declares", style=dotted, color=brown];
+    "TestVBProject.UserService.GetUser(System.Int32) As TestVBProject.User" -> "TestVBProject.User" [label="returns", style=dashed, color=orange];
+}

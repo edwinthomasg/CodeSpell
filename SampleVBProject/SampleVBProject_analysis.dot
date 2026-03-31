@@ -1,0 +1,245 @@
+digraph VBDependencyGraph {
+    rankdir=LR;
+    node [shape=box, style=filled, fontname="Helvetica"];
+    edge [fontname="Helvetica", fontsize=10];
+
+    subgraph cluster_0 {
+        label="ConsoleLogger.vb";
+        style=dashed;
+        color=gray;
+        subgraph cluster_1 {
+            label="ConsoleLogger";
+            style=solid;
+            color=darkblue;
+            fontcolor=darkblue;
+            "SampleVBProject.ConsoleLogger" [label="ConsoleLogger", fillcolor="#ADD8E6", shape=box];
+            "SampleVBProject.ConsoleLogger.LogInfo(System.String)" [label="LogInfo()", fillcolor="#87CEEB", shape=box];
+            "SampleVBProject.ConsoleLogger.LogError(System.String, System.Exception)" [label="LogError()", fillcolor="#87CEEB", shape=box];
+            "SampleVBProject.ConsoleLogger.FormatMessage(System.String, System.String) As System.String" [label="FormatMessage()", fillcolor="#87CEEB", shape=box];
+            "SampleVBProject.ConsoleLogger.New()" [label=".ctor()", fillcolor="#87CEEB", shape=box];
+            "SampleVBProject.ConsoleLogger.New(System.String)" [label=".ctor()", fillcolor="#87CEEB", shape=box];
+            "SampleVBProject.ConsoleLogger._prefix As System.String" [label="_prefix", fillcolor="#D5F5E3", shape=box];
+        }
+    }
+
+    subgraph cluster_2 {
+        label="Customer.vb";
+        style=dashed;
+        color=gray;
+        subgraph cluster_3 {
+            label="Customer";
+            style=solid;
+            color=darkblue;
+            fontcolor=darkblue;
+            "SampleVBProject.Customer" [label="Customer", fillcolor="#ADD8E6", shape=box];
+            "SampleVBProject.Customer.GetDisplayName() As System.String" [label="GetDisplayName()", fillcolor="#87CEEB", shape=box];
+            "SampleVBProject.Customer.New()" [label=".ctor()", fillcolor="#87CEEB", shape=box];
+            "SampleVBProject.Customer.New(System.String, System.String)" [label=".ctor()", fillcolor="#87CEEB", shape=box];
+            "SampleVBProject.Customer.Id As System.Int32" [label="Id", fillcolor="#D4E6F1", shape=box];
+            "SampleVBProject.Customer.Name As System.String" [label="Name", fillcolor="#D4E6F1", shape=box];
+            "SampleVBProject.Customer.Email As System.String" [label="Email", fillcolor="#D4E6F1", shape=box];
+            "SampleVBProject.Customer.IsActive As System.Boolean" [label="IsActive", fillcolor="#D4E6F1", shape=box];
+        }
+        subgraph cluster_4 {
+            label="Order";
+            style=solid;
+            color=darkblue;
+            fontcolor=darkblue;
+            "SampleVBProject.Order" [label="Order", fillcolor="#ADD8E6", shape=box];
+            "SampleVBProject.Order.AddItem(SampleVBProject.OrderItem)" [label="AddItem()", fillcolor="#87CEEB", shape=box];
+            "SampleVBProject.Order._items As System.Collections.Generic.List(Of SampleVBProject.OrderItem)" [label="_items", fillcolor="#D5F5E3", shape=box];
+            "SampleVBProject.Order.Id As System.Int32" [label="Id", fillcolor="#D4E6F1", shape=box];
+            "SampleVBProject.Order.CustomerId As System.Int32" [label="CustomerId", fillcolor="#D4E6F1", shape=box];
+            "SampleVBProject.Order.Total As System.Decimal" [label="Total", fillcolor="#D4E6F1", shape=box];
+            "SampleVBProject.Order.OrderDate As System.DateTime" [label="OrderDate", fillcolor="#D4E6F1", shape=box];
+            "SampleVBProject.Order.Items As System.Collections.Generic.IReadOnlyList(Of SampleVBProject.OrderItem)" [label="Items", fillcolor="#D4E6F1", shape=box];
+        }
+        subgraph cluster_5 {
+            label="OrderItem";
+            style=solid;
+            color=darkblue;
+            fontcolor=darkblue;
+            "SampleVBProject.OrderItem" [label="OrderItem", fillcolor="#ADD8E6", shape=box];
+            "SampleVBProject.OrderItem.ProductName As System.String" [label="ProductName", fillcolor="#D4E6F1", shape=box];
+            "SampleVBProject.OrderItem.Price As System.Decimal" [label="Price", fillcolor="#D4E6F1", shape=box];
+            "SampleVBProject.OrderItem.Quantity As System.Int32" [label="Quantity", fillcolor="#D4E6F1", shape=box];
+        }
+    }
+
+    subgraph cluster_6 {
+        label="CustomerRepository.vb";
+        style=dashed;
+        color=gray;
+        subgraph cluster_7 {
+            label="CustomerRepository";
+            style=solid;
+            color=darkblue;
+            fontcolor=darkblue;
+            "SampleVBProject.CustomerRepository" [label="CustomerRepository", fillcolor="#ADD8E6", shape=box];
+            "SampleVBProject.CustomerRepository.GetById(System.Int32) As SampleVBProject.Customer" [label="GetById()", fillcolor="#87CEEB", shape=box];
+            "SampleVBProject.CustomerRepository.GetAll() As System.Collections.Generic.List(Of SampleVBProject.Customer)" [label="GetAll()", fillcolor="#87CEEB", shape=box];
+            "SampleVBProject.CustomerRepository.Save(SampleVBProject.Customer)" [label="Save()", fillcolor="#87CEEB", shape=box];
+            "SampleVBProject.CustomerRepository.Delete(System.Int32)" [label="Delete()", fillcolor="#87CEEB", shape=box];
+            "SampleVBProject.CustomerRepository.FindByEmail(System.String) As SampleVBProject.Customer" [label="FindByEmail()", fillcolor="#87CEEB", shape=box];
+            "SampleVBProject.CustomerRepository.New(SampleVBProject.ILogger)" [label=".ctor()", fillcolor="#87CEEB", shape=box];
+            "SampleVBProject.CustomerRepository._customers As System.Collections.Generic.List(Of SampleVBProject.Customer)" [label="_customers", fillcolor="#D5F5E3", shape=box];
+            "SampleVBProject.CustomerRepository._logger As SampleVBProject.ILogger" [label="_logger", fillcolor="#D5F5E3", shape=box];
+        }
+    }
+
+    subgraph cluster_8 {
+        label="CustomerService.vb";
+        style=dashed;
+        color=gray;
+        subgraph cluster_9 {
+            label="CustomerService";
+            style=solid;
+            color=darkblue;
+            fontcolor=darkblue;
+            "SampleVBProject.CustomerService" [label="CustomerService", fillcolor="#ADD8E6", shape=box];
+            "SampleVBProject.CustomerService.GetCustomer(System.Int32) As SampleVBProject.Customer" [label="GetCustomer()", fillcolor="#87CEEB", shape=box];
+            "SampleVBProject.CustomerService.RegisterCustomer(System.String, System.String)" [label="RegisterCustomer()", fillcolor="#87CEEB", shape=box];
+            "SampleVBProject.CustomerService.GetAllActive() As System.Collections.Generic.List(Of SampleVBProject.Customer)" [label="GetAllActive()", fillcolor="#87CEEB", shape=box];
+            "SampleVBProject.CustomerService.DeactivateCustomer(System.Int32)" [label="DeactivateCustomer()", fillcolor="#87CEEB", shape=box];
+            "SampleVBProject.CustomerService.New(SampleVBProject.IRepository(Of SampleVBProject.Customer), SampleVBProject.ILogger)" [label=".ctor()", fillcolor="#87CEEB", shape=box];
+            "SampleVBProject.CustomerService._repository As SampleVBProject.IRepository(Of SampleVBProject.Customer)" [label="_repository", fillcolor="#D5F5E3", shape=box];
+            "SampleVBProject.CustomerService._logger As SampleVBProject.ILogger" [label="_logger", fillcolor="#D5F5E3", shape=box];
+        }
+    }
+
+    subgraph cluster_10 {
+        label="IRepository.vb";
+        style=dashed;
+        color=gray;
+        "SampleVBProject.IRepository(Of T)" [label="IRepository", fillcolor="#E6E6FA", shape=ellipse];
+        "SampleVBProject.ILogger" [label="ILogger", fillcolor="#E6E6FA", shape=ellipse];
+    }
+
+    subgraph cluster_11 {
+        label="Program.vb";
+        style=dashed;
+        color=gray;
+        subgraph cluster_12 {
+            label="Program";
+            style=solid;
+            color=darkblue;
+            fontcolor=darkblue;
+            "SampleVBProject.Program" [label="Program", fillcolor="#B0C4DE", shape=box];
+            "SampleVBProject.Program.Main(System.String())" [label="Main()", fillcolor="#90EE90", shape=box];
+        }
+    }
+
+
+    "SampleVBProject.ConsoleLogger" -> "SampleVBProject.ILogger" [label="implements", style=dashed, color=purple];
+    "SampleVBProject.ConsoleLogger.LogInfo(System.String)" -> "SampleVBProject.ConsoleLogger.FormatMessage(System.String, System.String) As System.String" [label="calls", color=blue];
+    "SampleVBProject.ConsoleLogger.LogInfo(System.String)" -> "System.Console.WriteLine(System.String)" [label="calls", color=blue];
+    "SampleVBProject.ConsoleLogger" -> "System.Console" [label="uses", style=dotted, color=gray];
+    "SampleVBProject.ConsoleLogger.LogError(System.String, System.Exception)" -> "SampleVBProject.ConsoleLogger.FormatMessage(System.String, System.String) As System.String" [label="calls", color=blue];
+    "SampleVBProject.ConsoleLogger.LogError(System.String, System.Exception)" -> "System.Console.WriteLine(System.String)" [label="calls", color=blue];
+    "SampleVBProject.ConsoleLogger.LogError(System.String, System.Exception)" -> "System.Exception.Message As System.String" [label="reads", color=teal];
+    "SampleVBProject.ConsoleLogger" -> "System.Exception" [label="uses", style=dotted, color=gray];
+    "SampleVBProject.ConsoleLogger.FormatMessage(System.String, System.String) As System.String" -> "System.DateTime.Now As System.DateTime" [label="reads", color=teal];
+    "SampleVBProject.ConsoleLogger" -> "Date" [label="uses", style=dotted, color=gray];
+    "SampleVBProject.ConsoleLogger.LogInfo(System.String)" -> "local:ConsoleLogger.vb:15:formattedMsg" [label="declares", style=dotted, color=brown];
+    "SampleVBProject.ConsoleLogger.LogError(System.String, System.Exception)" -> "local:ConsoleLogger.vb:20:formattedMsg" [label="declares", style=dotted, color=brown];
+    "SampleVBProject.ConsoleLogger.New()" -> "SampleVBProject.ConsoleLogger._prefix As System.String" [label="writes", color=red];
+    "SampleVBProject.ConsoleLogger.New(System.String)" -> "SampleVBProject.ConsoleLogger._prefix As System.String" [label="writes", color=red];
+    "SampleVBProject.Order.AddItem(SampleVBProject.OrderItem)" -> "System.Collections.Generic.List(Of SampleVBProject.OrderItem).Add(SampleVBProject.OrderItem)" [label="calls", color=blue];
+    "SampleVBProject.Order" -> "System.Collections.Generic.List(Of SampleVBProject.OrderItem)" [label="uses", style=dotted, color=gray];
+    "SampleVBProject.Order.AddItem(SampleVBProject.OrderItem)" -> "SampleVBProject.OrderItem.Price As System.Decimal" [label="reads", color=teal];
+    "SampleVBProject.Order" -> "SampleVBProject.OrderItem" [label="uses", style=dotted, color=gray];
+    "SampleVBProject.Order.AddItem(SampleVBProject.OrderItem)" -> "SampleVBProject.OrderItem.Quantity As System.Int32" [label="reads", color=teal];
+    "SampleVBProject.Customer.New(System.String, System.String)" -> "SampleVBProject.Customer.Name As System.String" [label="writes", color=red];
+    "SampleVBProject.Customer.New(System.String, System.String)" -> "SampleVBProject.Customer.Email As System.String" [label="writes", color=red];
+    "SampleVBProject.Customer.New(System.String, System.String)" -> "SampleVBProject.Customer.IsActive As System.Boolean" [label="writes", color=red];
+    "SampleVBProject.Order.AddItem(SampleVBProject.OrderItem)" -> "SampleVBProject.Order.Total As System.Decimal" [label="writes", color=red];
+    "SampleVBProject.CustomerRepository" -> "SampleVBProject.IRepository(Of SampleVBProject.Customer)" [label="implements", style=dashed, color=purple];
+    "SampleVBProject.CustomerRepository.GetById(System.Int32) As SampleVBProject.Customer" -> "SampleVBProject.ILogger.LogInfo(System.String)" [label="calls", color=blue];
+    "SampleVBProject.CustomerRepository" -> "SampleVBProject.ILogger" [label="uses", style=dotted, color=gray];
+    "SampleVBProject.CustomerRepository.GetById(System.Int32) As SampleVBProject.Customer" -> "System.Collections.Generic.IEnumerable(Of SampleVBProject.Customer).FirstOrDefault(System.Func(Of SampleVBProject.Customer, System.Boolean)) As SampleVBProject.Customer" [label="calls", color=blue];
+    "SampleVBProject.CustomerRepository" -> "System.Linq.Enumerable" [label="uses", style=dotted, color=gray];
+    "SampleVBProject.CustomerRepository.GetById(System.Int32) As SampleVBProject.Customer" -> "SampleVBProject.Customer.Id As System.Int32" [label="reads", color=teal];
+    "SampleVBProject.CustomerRepository" -> "SampleVBProject.Customer" [label="uses", style=dotted, color=gray];
+    "SampleVBProject.CustomerRepository.GetAll() As System.Collections.Generic.List(Of SampleVBProject.Customer)" -> "SampleVBProject.ILogger.LogInfo(System.String)" [label="calls", color=blue];
+    "SampleVBProject.CustomerRepository.GetAll() As System.Collections.Generic.List(Of SampleVBProject.Customer)" -> "System.Collections.Generic.IEnumerable(Of SampleVBProject.Customer).ToList() As System.Collections.Generic.List(Of SampleVBProject.Customer)" [label="calls", color=blue];
+    "SampleVBProject.CustomerRepository.Save(SampleVBProject.Customer)" -> "System.Collections.Generic.IEnumerable(Of SampleVBProject.Customer).FirstOrDefault(System.Func(Of SampleVBProject.Customer, System.Boolean)) As SampleVBProject.Customer" [label="calls", color=blue];
+    "SampleVBProject.CustomerRepository.Save(SampleVBProject.Customer)" -> "System.Collections.Generic.List(Of SampleVBProject.Customer).Remove(SampleVBProject.Customer) As System.Boolean" [label="calls", color=blue];
+    "SampleVBProject.CustomerRepository" -> "System.Collections.Generic.List(Of SampleVBProject.Customer)" [label="uses", style=dotted, color=gray];
+    "SampleVBProject.CustomerRepository.Save(SampleVBProject.Customer)" -> "System.Collections.Generic.List(Of SampleVBProject.Customer).Add(SampleVBProject.Customer)" [label="calls", color=blue];
+    "SampleVBProject.CustomerRepository.Save(SampleVBProject.Customer)" -> "SampleVBProject.ILogger.LogInfo(System.String)" [label="calls", color=blue];
+    "SampleVBProject.CustomerRepository.Save(SampleVBProject.Customer)" -> "SampleVBProject.Customer.GetDisplayName() As System.String" [label="calls", color=blue];
+    "SampleVBProject.CustomerRepository.Save(SampleVBProject.Customer)" -> "SampleVBProject.Customer.Id As System.Int32" [label="reads", color=teal];
+    "SampleVBProject.CustomerRepository.Delete(System.Int32)" -> "SampleVBProject.CustomerRepository.GetById(System.Int32) As SampleVBProject.Customer" [label="calls", color=blue];
+    "SampleVBProject.CustomerRepository.Delete(System.Int32)" -> "System.Collections.Generic.List(Of SampleVBProject.Customer).Remove(SampleVBProject.Customer) As System.Boolean" [label="calls", color=blue];
+    "SampleVBProject.CustomerRepository.Delete(System.Int32)" -> "SampleVBProject.ILogger.LogInfo(System.String)" [label="calls", color=blue];
+    "SampleVBProject.CustomerRepository.FindByEmail(System.String) As SampleVBProject.Customer" -> "System.Collections.Generic.IEnumerable(Of SampleVBProject.Customer).FirstOrDefault(System.Func(Of SampleVBProject.Customer, System.Boolean)) As SampleVBProject.Customer" [label="calls", color=blue];
+    "SampleVBProject.CustomerRepository.FindByEmail(System.String) As SampleVBProject.Customer" -> "SampleVBProject.Customer.Email As System.String" [label="reads", color=teal];
+    "SampleVBProject.CustomerRepository" -> "SampleVBProject.ILogger" [label="injects (logger)", style=bold, color=darkgreen];
+    "SampleVBProject.CustomerRepository.New(SampleVBProject.ILogger)" -> "SampleVBProject.CustomerRepository._logger As SampleVBProject.ILogger" [label="writes", color=red];
+    "SampleVBProject.CustomerRepository.Save(SampleVBProject.Customer)" -> "local:CustomerRepository.vb:22:existing" [label="declares", style=dotted, color=brown];
+    "SampleVBProject.CustomerRepository.Save(SampleVBProject.Customer)" -> "SampleVBProject.CustomerRepository._customers As System.Collections.Generic.List(Of SampleVBProject.Customer)" [label="reads", color=teal];
+    "SampleVBProject.CustomerRepository.Delete(System.Int32)" -> "local:CustomerRepository.vb:31:customer" [label="declares", style=dotted, color=brown];
+    "SampleVBProject.CustomerRepository.GetById(System.Int32) As SampleVBProject.Customer" -> "SampleVBProject.Customer" [label="returns", style=dashed, color=orange];
+    "SampleVBProject.CustomerRepository.FindByEmail(System.String) As SampleVBProject.Customer" -> "SampleVBProject.Customer" [label="returns", style=dashed, color=orange];
+    "SampleVBProject.CustomerService.GetCustomer(System.Int32) As SampleVBProject.Customer" -> "SampleVBProject.IRepository(Of SampleVBProject.Customer).GetById(System.Int32) As SampleVBProject.Customer" [label="calls", color=blue];
+    "SampleVBProject.CustomerService" -> "SampleVBProject.IRepository(Of SampleVBProject.Customer)" [label="uses", style=dotted, color=gray];
+    "SampleVBProject.CustomerService.GetCustomer(System.Int32) As SampleVBProject.Customer" -> "SampleVBProject.ILogger.LogError(System.String, System.Exception)" [label="calls", color=blue];
+    "SampleVBProject.CustomerService" -> "SampleVBProject.ILogger" [label="uses", style=dotted, color=gray];
+    "SampleVBProject.CustomerService.RegisterCustomer(System.String, System.String)" -> "SampleVBProject.IRepository(Of SampleVBProject.Customer).Save(SampleVBProject.Customer)" [label="calls", color=blue];
+    "SampleVBProject.CustomerService.RegisterCustomer(System.String, System.String)" -> "SampleVBProject.ILogger.LogInfo(System.String)" [label="calls", color=blue];
+    "SampleVBProject.CustomerService.RegisterCustomer(System.String, System.String)" -> "SampleVBProject.Customer.GetDisplayName() As System.String" [label="calls", color=blue];
+    "SampleVBProject.CustomerService" -> "SampleVBProject.Customer" [label="uses", style=dotted, color=gray];
+    "SampleVBProject.CustomerService.RegisterCustomer(System.String, System.String)" -> "SampleVBProject.Customer.New(System.String, System.String)" [label="calls", color=blue];
+    "SampleVBProject.CustomerService.GetAllActive() As System.Collections.Generic.List(Of SampleVBProject.Customer)" -> "SampleVBProject.IRepository(Of SampleVBProject.Customer).GetAll() As System.Collections.Generic.List(Of SampleVBProject.Customer)" [label="calls", color=blue];
+    "SampleVBProject.CustomerService.GetAllActive() As System.Collections.Generic.List(Of SampleVBProject.Customer)" -> "System.Collections.Generic.IEnumerable(Of SampleVBProject.Customer).ToList() As System.Collections.Generic.List(Of SampleVBProject.Customer)" [label="calls", color=blue];
+    "SampleVBProject.CustomerService" -> "System.Linq.Enumerable" [label="uses", style=dotted, color=gray];
+    "SampleVBProject.CustomerService.GetAllActive() As System.Collections.Generic.List(Of SampleVBProject.Customer)" -> "System.Collections.Generic.IEnumerable(Of SampleVBProject.Customer).Where(System.Func(Of SampleVBProject.Customer, System.Boolean)) As System.Collections.Generic.IEnumerable(Of SampleVBProject.Customer)" [label="calls", color=blue];
+    "SampleVBProject.CustomerService.GetAllActive() As System.Collections.Generic.List(Of SampleVBProject.Customer)" -> "SampleVBProject.Customer.IsActive As System.Boolean" [label="reads", color=teal];
+    "SampleVBProject.CustomerService.DeactivateCustomer(System.Int32)" -> "SampleVBProject.IRepository(Of SampleVBProject.Customer).GetById(System.Int32) As SampleVBProject.Customer" [label="calls", color=blue];
+    "SampleVBProject.CustomerService.DeactivateCustomer(System.Int32)" -> "SampleVBProject.IRepository(Of SampleVBProject.Customer).Save(SampleVBProject.Customer)" [label="calls", color=blue];
+    "SampleVBProject.CustomerService.DeactivateCustomer(System.Int32)" -> "SampleVBProject.ILogger.LogInfo(System.String)" [label="calls", color=blue];
+    "SampleVBProject.CustomerService.DeactivateCustomer(System.Int32)" -> "SampleVBProject.Customer.IsActive As System.Boolean" [label="writes", color=red];
+    "SampleVBProject.CustomerService" -> "SampleVBProject.IRepository(Of SampleVBProject.Customer)" [label="injects (repository)", style=bold, color=darkgreen];
+    "SampleVBProject.CustomerService.New(SampleVBProject.IRepository(Of SampleVBProject.Customer), SampleVBProject.ILogger)" -> "SampleVBProject.CustomerService._repository As SampleVBProject.IRepository(Of SampleVBProject.Customer)" [label="writes", color=red];
+    "SampleVBProject.CustomerService" -> "SampleVBProject.ILogger" [label="injects (logger)", style=bold, color=darkgreen];
+    "SampleVBProject.CustomerService.New(SampleVBProject.IRepository(Of SampleVBProject.Customer), SampleVBProject.ILogger)" -> "SampleVBProject.CustomerService._logger As SampleVBProject.ILogger" [label="writes", color=red];
+    "SampleVBProject.CustomerService.GetCustomer(System.Int32) As SampleVBProject.Customer" -> "local:CustomerService.vb:11:customer" [label="declares", style=dotted, color=brown];
+    "SampleVBProject.CustomerService.GetCustomer(System.Int32) As SampleVBProject.Customer" -> "SampleVBProject.CustomerService._repository As SampleVBProject.IRepository(Of SampleVBProject.Customer)" [label="reads", color=teal];
+    "SampleVBProject.CustomerService.RegisterCustomer(System.String, System.String)" -> "local:CustomerService.vb:19:newCustomer" [label="declares", style=dotted, color=brown];
+    "SampleVBProject.CustomerService.GetAllActive() As System.Collections.Generic.List(Of SampleVBProject.Customer)" -> "local:CustomerService.vb:25:all" [label="declares", style=dotted, color=brown];
+    "SampleVBProject.CustomerService.GetAllActive() As System.Collections.Generic.List(Of SampleVBProject.Customer)" -> "SampleVBProject.CustomerService._repository As SampleVBProject.IRepository(Of SampleVBProject.Customer)" [label="reads", color=teal];
+    "SampleVBProject.CustomerService.DeactivateCustomer(System.Int32)" -> "local:CustomerService.vb:30:customer" [label="declares", style=dotted, color=brown];
+    "SampleVBProject.CustomerService.DeactivateCustomer(System.Int32)" -> "SampleVBProject.CustomerService._repository As SampleVBProject.IRepository(Of SampleVBProject.Customer)" [label="reads", color=teal];
+    "SampleVBProject.CustomerService.GetCustomer(System.Int32) As SampleVBProject.Customer" -> "SampleVBProject.Customer" [label="returns", style=dashed, color=orange];
+    "SampleVBProject.Program.Main(System.String())" -> "SampleVBProject.CustomerService.RegisterCustomer(System.String, System.String)" [label="calls", color=blue];
+    "SampleVBProject.Program" -> "SampleVBProject.CustomerService" [label="uses", style=dotted, color=gray];
+    "SampleVBProject.Program.Main(System.String())" -> "SampleVBProject.CustomerService.GetAllActive() As System.Collections.Generic.List(Of SampleVBProject.Customer)" [label="calls", color=blue];
+    "SampleVBProject.Program.Main(System.String())" -> "System.Console.WriteLine(System.String)" [label="calls", color=blue];
+    "SampleVBProject.Program" -> "System.Console" [label="uses", style=dotted, color=gray];
+    "SampleVBProject.Program.Main(System.String())" -> "SampleVBProject.Customer.GetDisplayName() As System.String" [label="calls", color=blue];
+    "SampleVBProject.Program" -> "SampleVBProject.Customer" [label="uses", style=dotted, color=gray];
+    "SampleVBProject.Program.Main(System.String())" -> "SampleVBProject.CustomerService.DeactivateCustomer(System.Int32)" [label="calls", color=blue];
+    "SampleVBProject.Program.Main(System.String())" -> "SampleVBProject.Order.AddItem(SampleVBProject.OrderItem)" [label="calls", color=blue];
+    "SampleVBProject.Program" -> "SampleVBProject.Order" [label="uses", style=dotted, color=gray];
+    "SampleVBProject.Program.Main(System.String())" -> "SampleVBProject.Order.CustomerId As System.Int32" [label="writes", color=red];
+    "SampleVBProject.Program.Main(System.String())" -> "SampleVBProject.OrderItem.ProductName As System.String" [label="writes", color=red];
+    "SampleVBProject.Program" -> "SampleVBProject.OrderItem" [label="uses", style=dotted, color=gray];
+    "SampleVBProject.Program.Main(System.String())" -> "SampleVBProject.OrderItem.Price As System.Decimal" [label="writes", color=red];
+    "SampleVBProject.Program.Main(System.String())" -> "SampleVBProject.OrderItem.Quantity As System.Int32" [label="writes", color=red];
+    "SampleVBProject.Program.Main(System.String())" -> "SampleVBProject.Order.Total As System.Decimal" [label="reads", color=teal];
+    "SampleVBProject.Program.Main(System.String())" -> "SampleVBProject.ConsoleLogger.New(System.String)" [label="calls", color=blue];
+    "SampleVBProject.Program" -> "SampleVBProject.ConsoleLogger" [label="uses", style=dotted, color=gray];
+    "SampleVBProject.Program.Main(System.String())" -> "SampleVBProject.CustomerRepository.New(SampleVBProject.ILogger)" [label="calls", color=blue];
+    "SampleVBProject.Program" -> "SampleVBProject.CustomerRepository" [label="uses", style=dotted, color=gray];
+    "SampleVBProject.Program.Main(System.String())" -> "SampleVBProject.CustomerService.New(SampleVBProject.IRepository(Of SampleVBProject.Customer), SampleVBProject.ILogger)" [label="calls", color=blue];
+    "SampleVBProject.Program.Main(System.String())" -> "SampleVBProject.Order.New()" [label="calls", color=blue];
+    "SampleVBProject.Program.Main(System.String())" -> "SampleVBProject.OrderItem.New()" [label="calls", color=blue];
+    "SampleVBProject.Program.Main(System.String())" -> "local:Program.vb:5:logger" [label="declares", style=dotted, color=brown];
+    "SampleVBProject.Program" -> "SampleVBProject.ILogger" [label="uses", style=dotted, color=gray];
+    "SampleVBProject.Program.Main(System.String())" -> "local:Program.vb:6:repo" [label="declares", style=dotted, color=brown];
+    "SampleVBProject.Program.Main(System.String())" -> "local:Program.vb:7:service" [label="declares", style=dotted, color=brown];
+    "SampleVBProject.Program.Main(System.String())" -> "local:Program.vb:14:active" [label="declares", style=dotted, color=brown];
+    "SampleVBProject.Program.Main(System.String())" -> "service" [label="reads", color=teal];
+    "SampleVBProject.Program.Main(System.String())" -> "local:Program.vb:23:order" [label="declares", style=dotted, color=brown];
+    "SampleVBProject.Program.Main(System.String())" -> "local:Program.vb:25:item" [label="declares", style=dotted, color=brown];
+}

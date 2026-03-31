@@ -1,0 +1,1725 @@
+{
+  "metadata": {
+    "project_path": "D:\\soft-spell\\analyser-vb\\SampleVBProject\\SampleVBProject.vbproj",
+    "language": "vb",
+    "analysis_mode": "dependency_graph",
+    "generated_at": "2026-03-30T12:00:02.4405680Z"
+  },
+  "summary": {
+    "total_nodes": 62,
+    "total_edges": 112
+  },
+  "nodes": [
+    {
+      "id": "SampleVBProject.ConsoleLogger",
+      "name": "ConsoleLogger",
+      "qualified_name": "SampleVBProject.ConsoleLogger",
+      "type": "Class",
+      "file": "ConsoleLogger.vb",
+      "line": 1,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ]
+    },
+    {
+      "id": "SampleVBProject.ConsoleLogger.LogInfo(System.String)",
+      "name": "LogInfo",
+      "qualified_name": "SampleVBProject.ConsoleLogger.LogInfo(System.String)",
+      "type": "Method",
+      "file": "ConsoleLogger.vb",
+      "line": 14,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.ConsoleLogger"
+    },
+    {
+      "id": "SampleVBProject.ConsoleLogger.LogError(System.String, System.Exception)",
+      "name": "LogError",
+      "qualified_name": "SampleVBProject.ConsoleLogger.LogError(System.String, System.Exception)",
+      "type": "Method",
+      "file": "ConsoleLogger.vb",
+      "line": 19,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.ConsoleLogger"
+    },
+    {
+      "id": "SampleVBProject.ConsoleLogger.FormatMessage(System.String, System.String) As System.String",
+      "name": "FormatMessage",
+      "qualified_name": "SampleVBProject.ConsoleLogger.FormatMessage(System.String, System.String) As System.String",
+      "type": "Method",
+      "file": "ConsoleLogger.vb",
+      "line": 27,
+      "is_entry_point": false,
+      "modifiers": [
+        "Private"
+      ],
+      "containing_type": "SampleVBProject.ConsoleLogger"
+    },
+    {
+      "id": "SampleVBProject.ConsoleLogger.New()",
+      "name": ".ctor",
+      "qualified_name": "SampleVBProject.ConsoleLogger.New()",
+      "type": "Constructor",
+      "file": "ConsoleLogger.vb",
+      "line": 6,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.ConsoleLogger"
+    },
+    {
+      "id": "SampleVBProject.ConsoleLogger.New(System.String)",
+      "name": ".ctor",
+      "qualified_name": "SampleVBProject.ConsoleLogger.New(System.String)",
+      "type": "Constructor",
+      "file": "ConsoleLogger.vb",
+      "line": 10,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.ConsoleLogger"
+    },
+    {
+      "id": "SampleVBProject.ConsoleLogger._prefix As System.String",
+      "name": "_prefix",
+      "qualified_name": "SampleVBProject.ConsoleLogger._prefix As System.String",
+      "type": "Field",
+      "file": "ConsoleLogger.vb",
+      "line": 4,
+      "is_entry_point": false,
+      "modifiers": [
+        "Private",
+        "ReadOnly"
+      ],
+      "containing_type": "SampleVBProject.ConsoleLogger"
+    },
+    {
+      "id": "local:ConsoleLogger.vb:15:formattedMsg",
+      "name": "formattedMsg",
+      "qualified_name": "SampleVBProject.ConsoleLogger.LogInfo(System.String).formattedMsg",
+      "type": "Variable",
+      "file": "ConsoleLogger.vb",
+      "line": 15,
+      "is_entry_point": false,
+      "modifiers": [],
+      "containing_type": "SampleVBProject.ConsoleLogger.LogInfo(System.String)"
+    },
+    {
+      "id": "local:ConsoleLogger.vb:20:formattedMsg",
+      "name": "formattedMsg",
+      "qualified_name": "SampleVBProject.ConsoleLogger.LogError(System.String, System.Exception).formattedMsg",
+      "type": "Variable",
+      "file": "ConsoleLogger.vb",
+      "line": 20,
+      "is_entry_point": false,
+      "modifiers": [],
+      "containing_type": "SampleVBProject.ConsoleLogger.LogError(System.String, System.Exception)"
+    },
+    {
+      "id": "SampleVBProject.Customer",
+      "name": "Customer",
+      "qualified_name": "SampleVBProject.Customer",
+      "type": "Class",
+      "file": "Customer.vb",
+      "line": 1,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ]
+    },
+    {
+      "id": "SampleVBProject.Order",
+      "name": "Order",
+      "qualified_name": "SampleVBProject.Order",
+      "type": "Class",
+      "file": "Customer.vb",
+      "line": 21,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ]
+    },
+    {
+      "id": "SampleVBProject.OrderItem",
+      "name": "OrderItem",
+      "qualified_name": "SampleVBProject.OrderItem",
+      "type": "Class",
+      "file": "Customer.vb",
+      "line": 41,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ]
+    },
+    {
+      "id": "SampleVBProject.Customer.GetDisplayName() As System.String",
+      "name": "GetDisplayName",
+      "qualified_name": "SampleVBProject.Customer.GetDisplayName() As System.String",
+      "type": "Method",
+      "file": "Customer.vb",
+      "line": 16,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.Customer"
+    },
+    {
+      "id": "SampleVBProject.Order.AddItem(SampleVBProject.OrderItem)",
+      "name": "AddItem",
+      "qualified_name": "SampleVBProject.Order.AddItem(SampleVBProject.OrderItem)",
+      "type": "Method",
+      "file": "Customer.vb",
+      "line": 35,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.Order"
+    },
+    {
+      "id": "SampleVBProject.Customer.New()",
+      "name": ".ctor",
+      "qualified_name": "SampleVBProject.Customer.New()",
+      "type": "Constructor",
+      "file": "Customer.vb",
+      "line": 7,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.Customer"
+    },
+    {
+      "id": "SampleVBProject.Customer.New(System.String, System.String)",
+      "name": ".ctor",
+      "qualified_name": "SampleVBProject.Customer.New(System.String, System.String)",
+      "type": "Constructor",
+      "file": "Customer.vb",
+      "line": 10,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.Customer"
+    },
+    {
+      "id": "SampleVBProject.Order._items As System.Collections.Generic.List(Of SampleVBProject.OrderItem)",
+      "name": "_items",
+      "qualified_name": "SampleVBProject.Order._items As System.Collections.Generic.List(Of SampleVBProject.OrderItem)",
+      "type": "Field",
+      "file": "Customer.vb",
+      "line": 27,
+      "is_entry_point": false,
+      "modifiers": [
+        "Private",
+        "ReadOnly"
+      ],
+      "containing_type": "SampleVBProject.Order"
+    },
+    {
+      "id": "SampleVBProject.Customer.Id As System.Int32",
+      "name": "Id",
+      "qualified_name": "SampleVBProject.Customer.Id As System.Int32",
+      "type": "Property",
+      "file": "Customer.vb",
+      "line": 2,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.Customer"
+    },
+    {
+      "id": "SampleVBProject.Customer.Name As System.String",
+      "name": "Name",
+      "qualified_name": "SampleVBProject.Customer.Name As System.String",
+      "type": "Property",
+      "file": "Customer.vb",
+      "line": 3,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.Customer"
+    },
+    {
+      "id": "SampleVBProject.Customer.Email As System.String",
+      "name": "Email",
+      "qualified_name": "SampleVBProject.Customer.Email As System.String",
+      "type": "Property",
+      "file": "Customer.vb",
+      "line": 4,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.Customer"
+    },
+    {
+      "id": "SampleVBProject.Customer.IsActive As System.Boolean",
+      "name": "IsActive",
+      "qualified_name": "SampleVBProject.Customer.IsActive As System.Boolean",
+      "type": "Property",
+      "file": "Customer.vb",
+      "line": 5,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.Customer"
+    },
+    {
+      "id": "SampleVBProject.Order.Id As System.Int32",
+      "name": "Id",
+      "qualified_name": "SampleVBProject.Order.Id As System.Int32",
+      "type": "Property",
+      "file": "Customer.vb",
+      "line": 22,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.Order"
+    },
+    {
+      "id": "SampleVBProject.Order.CustomerId As System.Int32",
+      "name": "CustomerId",
+      "qualified_name": "SampleVBProject.Order.CustomerId As System.Int32",
+      "type": "Property",
+      "file": "Customer.vb",
+      "line": 23,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.Order"
+    },
+    {
+      "id": "SampleVBProject.Order.Total As System.Decimal",
+      "name": "Total",
+      "qualified_name": "SampleVBProject.Order.Total As System.Decimal",
+      "type": "Property",
+      "file": "Customer.vb",
+      "line": 24,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.Order"
+    },
+    {
+      "id": "SampleVBProject.Order.OrderDate As System.DateTime",
+      "name": "OrderDate",
+      "qualified_name": "SampleVBProject.Order.OrderDate As System.DateTime",
+      "type": "Property",
+      "file": "Customer.vb",
+      "line": 25,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.Order"
+    },
+    {
+      "id": "SampleVBProject.Order.Items As System.Collections.Generic.IReadOnlyList(Of SampleVBProject.OrderItem)",
+      "name": "Items",
+      "qualified_name": "SampleVBProject.Order.Items As System.Collections.Generic.IReadOnlyList(Of SampleVBProject.OrderItem)",
+      "type": "Property",
+      "file": "Customer.vb",
+      "line": 29,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.Order"
+    },
+    {
+      "id": "SampleVBProject.OrderItem.ProductName As System.String",
+      "name": "ProductName",
+      "qualified_name": "SampleVBProject.OrderItem.ProductName As System.String",
+      "type": "Property",
+      "file": "Customer.vb",
+      "line": 42,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.OrderItem"
+    },
+    {
+      "id": "SampleVBProject.OrderItem.Price As System.Decimal",
+      "name": "Price",
+      "qualified_name": "SampleVBProject.OrderItem.Price As System.Decimal",
+      "type": "Property",
+      "file": "Customer.vb",
+      "line": 43,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.OrderItem"
+    },
+    {
+      "id": "SampleVBProject.OrderItem.Quantity As System.Int32",
+      "name": "Quantity",
+      "qualified_name": "SampleVBProject.OrderItem.Quantity As System.Int32",
+      "type": "Property",
+      "file": "Customer.vb",
+      "line": 44,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.OrderItem"
+    },
+    {
+      "id": "SampleVBProject.CustomerRepository",
+      "name": "CustomerRepository",
+      "qualified_name": "SampleVBProject.CustomerRepository",
+      "type": "Class",
+      "file": "CustomerRepository.vb",
+      "line": 1,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ]
+    },
+    {
+      "id": "SampleVBProject.CustomerRepository.GetById(System.Int32) As SampleVBProject.Customer",
+      "name": "GetById",
+      "qualified_name": "SampleVBProject.CustomerRepository.GetById(System.Int32) As SampleVBProject.Customer",
+      "type": "Method",
+      "file": "CustomerRepository.vb",
+      "line": 11,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.CustomerRepository"
+    },
+    {
+      "id": "SampleVBProject.CustomerRepository.GetAll() As System.Collections.Generic.List(Of SampleVBProject.Customer)",
+      "name": "GetAll",
+      "qualified_name": "SampleVBProject.CustomerRepository.GetAll() As System.Collections.Generic.List(Of SampleVBProject.Customer)",
+      "type": "Method",
+      "file": "CustomerRepository.vb",
+      "line": 16,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.CustomerRepository"
+    },
+    {
+      "id": "SampleVBProject.CustomerRepository.Save(SampleVBProject.Customer)",
+      "name": "Save",
+      "qualified_name": "SampleVBProject.CustomerRepository.Save(SampleVBProject.Customer)",
+      "type": "Method",
+      "file": "CustomerRepository.vb",
+      "line": 21,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.CustomerRepository"
+    },
+    {
+      "id": "SampleVBProject.CustomerRepository.Delete(System.Int32)",
+      "name": "Delete",
+      "qualified_name": "SampleVBProject.CustomerRepository.Delete(System.Int32)",
+      "type": "Method",
+      "file": "CustomerRepository.vb",
+      "line": 30,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.CustomerRepository"
+    },
+    {
+      "id": "SampleVBProject.CustomerRepository.FindByEmail(System.String) As SampleVBProject.Customer",
+      "name": "FindByEmail",
+      "qualified_name": "SampleVBProject.CustomerRepository.FindByEmail(System.String) As SampleVBProject.Customer",
+      "type": "Method",
+      "file": "CustomerRepository.vb",
+      "line": 38,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.CustomerRepository"
+    },
+    {
+      "id": "SampleVBProject.CustomerRepository.New(SampleVBProject.ILogger)",
+      "name": ".ctor",
+      "qualified_name": "SampleVBProject.CustomerRepository.New(SampleVBProject.ILogger)",
+      "type": "Constructor",
+      "file": "CustomerRepository.vb",
+      "line": 7,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.CustomerRepository"
+    },
+    {
+      "id": "SampleVBProject.CustomerRepository._customers As System.Collections.Generic.List(Of SampleVBProject.Customer)",
+      "name": "_customers",
+      "qualified_name": "SampleVBProject.CustomerRepository._customers As System.Collections.Generic.List(Of SampleVBProject.Customer)",
+      "type": "Field",
+      "file": "CustomerRepository.vb",
+      "line": 4,
+      "is_entry_point": false,
+      "modifiers": [
+        "Private",
+        "ReadOnly"
+      ],
+      "containing_type": "SampleVBProject.CustomerRepository"
+    },
+    {
+      "id": "SampleVBProject.CustomerRepository._logger As SampleVBProject.ILogger",
+      "name": "_logger",
+      "qualified_name": "SampleVBProject.CustomerRepository._logger As SampleVBProject.ILogger",
+      "type": "Field",
+      "file": "CustomerRepository.vb",
+      "line": 5,
+      "is_entry_point": false,
+      "modifiers": [
+        "Private",
+        "ReadOnly"
+      ],
+      "containing_type": "SampleVBProject.CustomerRepository"
+    },
+    {
+      "id": "local:CustomerRepository.vb:22:existing",
+      "name": "existing",
+      "qualified_name": "SampleVBProject.CustomerRepository.Save(SampleVBProject.Customer).existing",
+      "type": "Variable",
+      "file": "CustomerRepository.vb",
+      "line": 22,
+      "is_entry_point": false,
+      "modifiers": [],
+      "containing_type": "SampleVBProject.CustomerRepository.Save(SampleVBProject.Customer)"
+    },
+    {
+      "id": "local:CustomerRepository.vb:31:customer",
+      "name": "customer",
+      "qualified_name": "SampleVBProject.CustomerRepository.Delete(System.Int32).customer",
+      "type": "Variable",
+      "file": "CustomerRepository.vb",
+      "line": 31,
+      "is_entry_point": false,
+      "modifiers": [],
+      "containing_type": "SampleVBProject.CustomerRepository.Delete(System.Int32)"
+    },
+    {
+      "id": "SampleVBProject.CustomerService",
+      "name": "CustomerService",
+      "qualified_name": "SampleVBProject.CustomerService",
+      "type": "Class",
+      "file": "CustomerService.vb",
+      "line": 1,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ]
+    },
+    {
+      "id": "SampleVBProject.CustomerService.GetCustomer(System.Int32) As SampleVBProject.Customer",
+      "name": "GetCustomer",
+      "qualified_name": "SampleVBProject.CustomerService.GetCustomer(System.Int32) As SampleVBProject.Customer",
+      "type": "Method",
+      "file": "CustomerService.vb",
+      "line": 10,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.CustomerService"
+    },
+    {
+      "id": "SampleVBProject.CustomerService.RegisterCustomer(System.String, System.String)",
+      "name": "RegisterCustomer",
+      "qualified_name": "SampleVBProject.CustomerService.RegisterCustomer(System.String, System.String)",
+      "type": "Method",
+      "file": "CustomerService.vb",
+      "line": 18,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.CustomerService"
+    },
+    {
+      "id": "SampleVBProject.CustomerService.GetAllActive() As System.Collections.Generic.List(Of SampleVBProject.Customer)",
+      "name": "GetAllActive",
+      "qualified_name": "SampleVBProject.CustomerService.GetAllActive() As System.Collections.Generic.List(Of SampleVBProject.Customer)",
+      "type": "Method",
+      "file": "CustomerService.vb",
+      "line": 24,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.CustomerService"
+    },
+    {
+      "id": "SampleVBProject.CustomerService.DeactivateCustomer(System.Int32)",
+      "name": "DeactivateCustomer",
+      "qualified_name": "SampleVBProject.CustomerService.DeactivateCustomer(System.Int32)",
+      "type": "Method",
+      "file": "CustomerService.vb",
+      "line": 29,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.CustomerService"
+    },
+    {
+      "id": "SampleVBProject.CustomerService.New(SampleVBProject.IRepository(Of SampleVBProject.Customer), SampleVBProject.ILogger)",
+      "name": ".ctor",
+      "qualified_name": "SampleVBProject.CustomerService.New(SampleVBProject.IRepository(Of SampleVBProject.Customer), SampleVBProject.ILogger)",
+      "type": "Constructor",
+      "file": "CustomerService.vb",
+      "line": 5,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "SampleVBProject.CustomerService"
+    },
+    {
+      "id": "SampleVBProject.CustomerService._repository As SampleVBProject.IRepository(Of SampleVBProject.Customer)",
+      "name": "_repository",
+      "qualified_name": "SampleVBProject.CustomerService._repository As SampleVBProject.IRepository(Of SampleVBProject.Customer)",
+      "type": "Field",
+      "file": "CustomerService.vb",
+      "line": 2,
+      "is_entry_point": false,
+      "modifiers": [
+        "Private",
+        "ReadOnly"
+      ],
+      "containing_type": "SampleVBProject.CustomerService"
+    },
+    {
+      "id": "SampleVBProject.CustomerService._logger As SampleVBProject.ILogger",
+      "name": "_logger",
+      "qualified_name": "SampleVBProject.CustomerService._logger As SampleVBProject.ILogger",
+      "type": "Field",
+      "file": "CustomerService.vb",
+      "line": 3,
+      "is_entry_point": false,
+      "modifiers": [
+        "Private",
+        "ReadOnly"
+      ],
+      "containing_type": "SampleVBProject.CustomerService"
+    },
+    {
+      "id": "local:CustomerService.vb:11:customer",
+      "name": "customer",
+      "qualified_name": "SampleVBProject.CustomerService.GetCustomer(System.Int32) As SampleVBProject.Customer.customer",
+      "type": "Variable",
+      "file": "CustomerService.vb",
+      "line": 11,
+      "is_entry_point": false,
+      "modifiers": [],
+      "containing_type": "SampleVBProject.CustomerService.GetCustomer(System.Int32) As SampleVBProject.Customer"
+    },
+    {
+      "id": "local:CustomerService.vb:19:newCustomer",
+      "name": "newCustomer",
+      "qualified_name": "SampleVBProject.CustomerService.RegisterCustomer(System.String, System.String).newCustomer",
+      "type": "Variable",
+      "file": "CustomerService.vb",
+      "line": 19,
+      "is_entry_point": false,
+      "modifiers": [],
+      "containing_type": "SampleVBProject.CustomerService.RegisterCustomer(System.String, System.String)"
+    },
+    {
+      "id": "local:CustomerService.vb:25:all",
+      "name": "all",
+      "qualified_name": "SampleVBProject.CustomerService.GetAllActive() As System.Collections.Generic.List(Of SampleVBProject.Customer).all",
+      "type": "Variable",
+      "file": "CustomerService.vb",
+      "line": 25,
+      "is_entry_point": false,
+      "modifiers": [],
+      "containing_type": "SampleVBProject.CustomerService.GetAllActive() As System.Collections.Generic.List(Of SampleVBProject.Customer)"
+    },
+    {
+      "id": "local:CustomerService.vb:30:customer",
+      "name": "customer",
+      "qualified_name": "SampleVBProject.CustomerService.DeactivateCustomer(System.Int32).customer",
+      "type": "Variable",
+      "file": "CustomerService.vb",
+      "line": 30,
+      "is_entry_point": false,
+      "modifiers": [],
+      "containing_type": "SampleVBProject.CustomerService.DeactivateCustomer(System.Int32)"
+    },
+    {
+      "id": "SampleVBProject.IRepository(Of T)",
+      "name": "IRepository",
+      "qualified_name": "SampleVBProject.IRepository(Of T)",
+      "type": "Interface",
+      "file": "IRepository.vb",
+      "line": 1,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public",
+        "MustOverride",
+        "Generic"
+      ]
+    },
+    {
+      "id": "SampleVBProject.ILogger",
+      "name": "ILogger",
+      "qualified_name": "SampleVBProject.ILogger",
+      "type": "Interface",
+      "file": "IRepository.vb",
+      "line": 8,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public",
+        "MustOverride"
+      ]
+    },
+    {
+      "id": "SampleVBProject.Program",
+      "name": "Program",
+      "qualified_name": "SampleVBProject.Program",
+      "type": "Module",
+      "file": "Program.vb",
+      "line": 3,
+      "is_entry_point": false,
+      "modifiers": [
+        "Friend",
+        "NotInheritable"
+      ]
+    },
+    {
+      "id": "SampleVBProject.Program.Main(System.String())",
+      "name": "Main",
+      "qualified_name": "SampleVBProject.Program.Main(System.String())",
+      "type": "Method",
+      "file": "Program.vb",
+      "line": 4,
+      "is_entry_point": true,
+      "modifiers": [
+        "Public",
+        "Shared"
+      ],
+      "containing_type": "SampleVBProject.Program"
+    },
+    {
+      "id": "local:Program.vb:5:logger",
+      "name": "logger",
+      "qualified_name": "SampleVBProject.Program.Main(System.String()).logger",
+      "type": "Variable",
+      "file": "Program.vb",
+      "line": 5,
+      "is_entry_point": false,
+      "modifiers": [],
+      "containing_type": "SampleVBProject.Program.Main(System.String())"
+    },
+    {
+      "id": "local:Program.vb:6:repo",
+      "name": "repo",
+      "qualified_name": "SampleVBProject.Program.Main(System.String()).repo",
+      "type": "Variable",
+      "file": "Program.vb",
+      "line": 6,
+      "is_entry_point": false,
+      "modifiers": [],
+      "containing_type": "SampleVBProject.Program.Main(System.String())"
+    },
+    {
+      "id": "local:Program.vb:7:service",
+      "name": "service",
+      "qualified_name": "SampleVBProject.Program.Main(System.String()).service",
+      "type": "Variable",
+      "file": "Program.vb",
+      "line": 7,
+      "is_entry_point": false,
+      "modifiers": [],
+      "containing_type": "SampleVBProject.Program.Main(System.String())"
+    },
+    {
+      "id": "local:Program.vb:14:active",
+      "name": "active",
+      "qualified_name": "SampleVBProject.Program.Main(System.String()).active",
+      "type": "Variable",
+      "file": "Program.vb",
+      "line": 14,
+      "is_entry_point": false,
+      "modifiers": [],
+      "containing_type": "SampleVBProject.Program.Main(System.String())"
+    },
+    {
+      "id": "local:Program.vb:23:order",
+      "name": "order",
+      "qualified_name": "SampleVBProject.Program.Main(System.String()).order",
+      "type": "Variable",
+      "file": "Program.vb",
+      "line": 23,
+      "is_entry_point": false,
+      "modifiers": [],
+      "containing_type": "SampleVBProject.Program.Main(System.String())"
+    },
+    {
+      "id": "local:Program.vb:25:item",
+      "name": "item",
+      "qualified_name": "SampleVBProject.Program.Main(System.String()).item",
+      "type": "Variable",
+      "file": "Program.vb",
+      "line": 25,
+      "is_entry_point": false,
+      "modifiers": [],
+      "containing_type": "SampleVBProject.Program.Main(System.String())"
+    }
+  ],
+  "edges": [
+    {
+      "source": "SampleVBProject.ConsoleLogger",
+      "target": "SampleVBProject.ILogger",
+      "type": "Implements",
+      "label": "implements",
+      "file": "ConsoleLogger.vb",
+      "line": 1
+    },
+    {
+      "source": "SampleVBProject.ConsoleLogger.LogInfo(System.String)",
+      "target": "SampleVBProject.ConsoleLogger.FormatMessage(System.String, System.String) As System.String",
+      "type": "Calls",
+      "label": "calls",
+      "file": "ConsoleLogger.vb",
+      "line": 15
+    },
+    {
+      "source": "SampleVBProject.ConsoleLogger.LogInfo(System.String)",
+      "target": "System.Console.WriteLine(System.String)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "ConsoleLogger.vb",
+      "line": 16
+    },
+    {
+      "source": "SampleVBProject.ConsoleLogger",
+      "target": "System.Console",
+      "type": "Uses",
+      "label": "uses",
+      "file": "ConsoleLogger.vb",
+      "line": 16
+    },
+    {
+      "source": "SampleVBProject.ConsoleLogger.LogError(System.String, System.Exception)",
+      "target": "SampleVBProject.ConsoleLogger.FormatMessage(System.String, System.String) As System.String",
+      "type": "Calls",
+      "label": "calls",
+      "file": "ConsoleLogger.vb",
+      "line": 20
+    },
+    {
+      "source": "SampleVBProject.ConsoleLogger.LogError(System.String, System.Exception)",
+      "target": "System.Console.WriteLine(System.String)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "ConsoleLogger.vb",
+      "line": 21
+    },
+    {
+      "source": "SampleVBProject.ConsoleLogger.LogError(System.String, System.Exception)",
+      "target": "System.Exception.Message As System.String",
+      "type": "Reads",
+      "label": "reads",
+      "file": "ConsoleLogger.vb",
+      "line": 23
+    },
+    {
+      "source": "SampleVBProject.ConsoleLogger",
+      "target": "System.Exception",
+      "type": "Uses",
+      "label": "uses",
+      "file": "ConsoleLogger.vb",
+      "line": 23
+    },
+    {
+      "source": "SampleVBProject.ConsoleLogger.FormatMessage(System.String, System.String) As System.String",
+      "target": "System.DateTime.Now As System.DateTime",
+      "type": "Reads",
+      "label": "reads",
+      "file": "ConsoleLogger.vb",
+      "line": 28
+    },
+    {
+      "source": "SampleVBProject.ConsoleLogger",
+      "target": "Date",
+      "type": "Uses",
+      "label": "uses",
+      "file": "ConsoleLogger.vb",
+      "line": 28
+    },
+    {
+      "source": "SampleVBProject.ConsoleLogger.LogInfo(System.String)",
+      "target": "local:ConsoleLogger.vb:15:formattedMsg",
+      "type": "Declares",
+      "label": "declares",
+      "file": "ConsoleLogger.vb",
+      "line": 15
+    },
+    {
+      "source": "SampleVBProject.ConsoleLogger.LogError(System.String, System.Exception)",
+      "target": "local:ConsoleLogger.vb:20:formattedMsg",
+      "type": "Declares",
+      "label": "declares",
+      "file": "ConsoleLogger.vb",
+      "line": 20
+    },
+    {
+      "source": "SampleVBProject.ConsoleLogger.New()",
+      "target": "SampleVBProject.ConsoleLogger._prefix As System.String",
+      "type": "Writes",
+      "label": "writes",
+      "file": "ConsoleLogger.vb",
+      "line": 7
+    },
+    {
+      "source": "SampleVBProject.ConsoleLogger.New(System.String)",
+      "target": "SampleVBProject.ConsoleLogger._prefix As System.String",
+      "type": "Writes",
+      "label": "writes",
+      "file": "ConsoleLogger.vb",
+      "line": 11
+    },
+    {
+      "source": "SampleVBProject.Order.AddItem(SampleVBProject.OrderItem)",
+      "target": "System.Collections.Generic.List(Of SampleVBProject.OrderItem).Add(SampleVBProject.OrderItem)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "Customer.vb",
+      "line": 36
+    },
+    {
+      "source": "SampleVBProject.Order",
+      "target": "System.Collections.Generic.List(Of SampleVBProject.OrderItem)",
+      "type": "Uses",
+      "label": "uses",
+      "file": "Customer.vb",
+      "line": 36
+    },
+    {
+      "source": "SampleVBProject.Order.AddItem(SampleVBProject.OrderItem)",
+      "target": "SampleVBProject.OrderItem.Price As System.Decimal",
+      "type": "Reads",
+      "label": "reads",
+      "file": "Customer.vb",
+      "line": 37
+    },
+    {
+      "source": "SampleVBProject.Order",
+      "target": "SampleVBProject.OrderItem",
+      "type": "Uses",
+      "label": "uses",
+      "file": "Customer.vb",
+      "line": 37
+    },
+    {
+      "source": "SampleVBProject.Order.AddItem(SampleVBProject.OrderItem)",
+      "target": "SampleVBProject.OrderItem.Quantity As System.Int32",
+      "type": "Reads",
+      "label": "reads",
+      "file": "Customer.vb",
+      "line": 37
+    },
+    {
+      "source": "SampleVBProject.Customer.New(System.String, System.String)",
+      "target": "SampleVBProject.Customer.Name As System.String",
+      "type": "Writes",
+      "label": "writes",
+      "file": "Customer.vb",
+      "line": 11
+    },
+    {
+      "source": "SampleVBProject.Customer.New(System.String, System.String)",
+      "target": "SampleVBProject.Customer.Email As System.String",
+      "type": "Writes",
+      "label": "writes",
+      "file": "Customer.vb",
+      "line": 12
+    },
+    {
+      "source": "SampleVBProject.Customer.New(System.String, System.String)",
+      "target": "SampleVBProject.Customer.IsActive As System.Boolean",
+      "type": "Writes",
+      "label": "writes",
+      "file": "Customer.vb",
+      "line": 13
+    },
+    {
+      "source": "SampleVBProject.Order.AddItem(SampleVBProject.OrderItem)",
+      "target": "SampleVBProject.Order.Total As System.Decimal",
+      "type": "Writes",
+      "label": "writes",
+      "file": "Customer.vb",
+      "line": 37
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository",
+      "target": "SampleVBProject.IRepository(Of SampleVBProject.Customer)",
+      "type": "Implements",
+      "label": "implements",
+      "file": "CustomerRepository.vb",
+      "line": 1
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository.GetById(System.Int32) As SampleVBProject.Customer",
+      "target": "SampleVBProject.ILogger.LogInfo(System.String)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "CustomerRepository.vb",
+      "line": 12
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository",
+      "target": "SampleVBProject.ILogger",
+      "type": "Uses",
+      "label": "uses",
+      "file": "CustomerRepository.vb",
+      "line": 12
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository.GetById(System.Int32) As SampleVBProject.Customer",
+      "target": "System.Collections.Generic.IEnumerable(Of SampleVBProject.Customer).FirstOrDefault(System.Func(Of SampleVBProject.Customer, System.Boolean)) As SampleVBProject.Customer",
+      "type": "Calls",
+      "label": "calls",
+      "file": "CustomerRepository.vb",
+      "line": 13
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository",
+      "target": "System.Linq.Enumerable",
+      "type": "Uses",
+      "label": "uses",
+      "file": "CustomerRepository.vb",
+      "line": 13
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository.GetById(System.Int32) As SampleVBProject.Customer",
+      "target": "SampleVBProject.Customer.Id As System.Int32",
+      "type": "Reads",
+      "label": "reads",
+      "file": "CustomerRepository.vb",
+      "line": 13
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository",
+      "target": "SampleVBProject.Customer",
+      "type": "Uses",
+      "label": "uses",
+      "file": "CustomerRepository.vb",
+      "line": 13
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository.GetAll() As System.Collections.Generic.List(Of SampleVBProject.Customer)",
+      "target": "SampleVBProject.ILogger.LogInfo(System.String)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "CustomerRepository.vb",
+      "line": 17
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository.GetAll() As System.Collections.Generic.List(Of SampleVBProject.Customer)",
+      "target": "System.Collections.Generic.IEnumerable(Of SampleVBProject.Customer).ToList() As System.Collections.Generic.List(Of SampleVBProject.Customer)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "CustomerRepository.vb",
+      "line": 18
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository.Save(SampleVBProject.Customer)",
+      "target": "System.Collections.Generic.IEnumerable(Of SampleVBProject.Customer).FirstOrDefault(System.Func(Of SampleVBProject.Customer, System.Boolean)) As SampleVBProject.Customer",
+      "type": "Calls",
+      "label": "calls",
+      "file": "CustomerRepository.vb",
+      "line": 22
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository.Save(SampleVBProject.Customer)",
+      "target": "System.Collections.Generic.List(Of SampleVBProject.Customer).Remove(SampleVBProject.Customer) As System.Boolean",
+      "type": "Calls",
+      "label": "calls",
+      "file": "CustomerRepository.vb",
+      "line": 24
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository",
+      "target": "System.Collections.Generic.List(Of SampleVBProject.Customer)",
+      "type": "Uses",
+      "label": "uses",
+      "file": "CustomerRepository.vb",
+      "line": 24
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository.Save(SampleVBProject.Customer)",
+      "target": "System.Collections.Generic.List(Of SampleVBProject.Customer).Add(SampleVBProject.Customer)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "CustomerRepository.vb",
+      "line": 26
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository.Save(SampleVBProject.Customer)",
+      "target": "SampleVBProject.ILogger.LogInfo(System.String)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "CustomerRepository.vb",
+      "line": 27
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository.Save(SampleVBProject.Customer)",
+      "target": "SampleVBProject.Customer.GetDisplayName() As System.String",
+      "type": "Calls",
+      "label": "calls",
+      "file": "CustomerRepository.vb",
+      "line": 27
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository.Save(SampleVBProject.Customer)",
+      "target": "SampleVBProject.Customer.Id As System.Int32",
+      "type": "Reads",
+      "label": "reads",
+      "file": "CustomerRepository.vb",
+      "line": 22
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository.Delete(System.Int32)",
+      "target": "SampleVBProject.CustomerRepository.GetById(System.Int32) As SampleVBProject.Customer",
+      "type": "Calls",
+      "label": "calls",
+      "file": "CustomerRepository.vb",
+      "line": 31
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository.Delete(System.Int32)",
+      "target": "System.Collections.Generic.List(Of SampleVBProject.Customer).Remove(SampleVBProject.Customer) As System.Boolean",
+      "type": "Calls",
+      "label": "calls",
+      "file": "CustomerRepository.vb",
+      "line": 33
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository.Delete(System.Int32)",
+      "target": "SampleVBProject.ILogger.LogInfo(System.String)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "CustomerRepository.vb",
+      "line": 34
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository.FindByEmail(System.String) As SampleVBProject.Customer",
+      "target": "System.Collections.Generic.IEnumerable(Of SampleVBProject.Customer).FirstOrDefault(System.Func(Of SampleVBProject.Customer, System.Boolean)) As SampleVBProject.Customer",
+      "type": "Calls",
+      "label": "calls",
+      "file": "CustomerRepository.vb",
+      "line": 39
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository.FindByEmail(System.String) As SampleVBProject.Customer",
+      "target": "SampleVBProject.Customer.Email As System.String",
+      "type": "Reads",
+      "label": "reads",
+      "file": "CustomerRepository.vb",
+      "line": 39
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository",
+      "target": "SampleVBProject.ILogger",
+      "type": "Injects",
+      "label": "injects (logger)",
+      "file": "CustomerRepository.vb",
+      "line": 7
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository.New(SampleVBProject.ILogger)",
+      "target": "SampleVBProject.CustomerRepository._logger As SampleVBProject.ILogger",
+      "type": "Writes",
+      "label": "writes",
+      "file": "CustomerRepository.vb",
+      "line": 8
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository.Save(SampleVBProject.Customer)",
+      "target": "local:CustomerRepository.vb:22:existing",
+      "type": "Declares",
+      "label": "declares",
+      "file": "CustomerRepository.vb",
+      "line": 22
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository.Save(SampleVBProject.Customer)",
+      "target": "SampleVBProject.CustomerRepository._customers As System.Collections.Generic.List(Of SampleVBProject.Customer)",
+      "type": "Reads",
+      "label": "reads",
+      "file": "CustomerRepository.vb",
+      "line": 22
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository.Delete(System.Int32)",
+      "target": "local:CustomerRepository.vb:31:customer",
+      "type": "Declares",
+      "label": "declares",
+      "file": "CustomerRepository.vb",
+      "line": 31
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository.GetById(System.Int32) As SampleVBProject.Customer",
+      "target": "SampleVBProject.Customer",
+      "type": "Returns",
+      "label": "returns",
+      "file": "CustomerRepository.vb",
+      "line": 11
+    },
+    {
+      "source": "SampleVBProject.CustomerRepository.FindByEmail(System.String) As SampleVBProject.Customer",
+      "target": "SampleVBProject.Customer",
+      "type": "Returns",
+      "label": "returns",
+      "file": "CustomerRepository.vb",
+      "line": 38
+    },
+    {
+      "source": "SampleVBProject.CustomerService.GetCustomer(System.Int32) As SampleVBProject.Customer",
+      "target": "SampleVBProject.IRepository(Of SampleVBProject.Customer).GetById(System.Int32) As SampleVBProject.Customer",
+      "type": "Calls",
+      "label": "calls",
+      "file": "CustomerService.vb",
+      "line": 11
+    },
+    {
+      "source": "SampleVBProject.CustomerService",
+      "target": "SampleVBProject.IRepository(Of SampleVBProject.Customer)",
+      "type": "Uses",
+      "label": "uses",
+      "file": "CustomerService.vb",
+      "line": 11
+    },
+    {
+      "source": "SampleVBProject.CustomerService.GetCustomer(System.Int32) As SampleVBProject.Customer",
+      "target": "SampleVBProject.ILogger.LogError(System.String, System.Exception)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "CustomerService.vb",
+      "line": 13
+    },
+    {
+      "source": "SampleVBProject.CustomerService",
+      "target": "SampleVBProject.ILogger",
+      "type": "Uses",
+      "label": "uses",
+      "file": "CustomerService.vb",
+      "line": 13
+    },
+    {
+      "source": "SampleVBProject.CustomerService.RegisterCustomer(System.String, System.String)",
+      "target": "SampleVBProject.IRepository(Of SampleVBProject.Customer).Save(SampleVBProject.Customer)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "CustomerService.vb",
+      "line": 20
+    },
+    {
+      "source": "SampleVBProject.CustomerService.RegisterCustomer(System.String, System.String)",
+      "target": "SampleVBProject.ILogger.LogInfo(System.String)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "CustomerService.vb",
+      "line": 21
+    },
+    {
+      "source": "SampleVBProject.CustomerService.RegisterCustomer(System.String, System.String)",
+      "target": "SampleVBProject.Customer.GetDisplayName() As System.String",
+      "type": "Calls",
+      "label": "calls",
+      "file": "CustomerService.vb",
+      "line": 21
+    },
+    {
+      "source": "SampleVBProject.CustomerService",
+      "target": "SampleVBProject.Customer",
+      "type": "Uses",
+      "label": "uses",
+      "file": "CustomerService.vb",
+      "line": 21
+    },
+    {
+      "source": "SampleVBProject.CustomerService.RegisterCustomer(System.String, System.String)",
+      "target": "SampleVBProject.Customer.New(System.String, System.String)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "CustomerService.vb",
+      "line": 19
+    },
+    {
+      "source": "SampleVBProject.CustomerService.GetAllActive() As System.Collections.Generic.List(Of SampleVBProject.Customer)",
+      "target": "SampleVBProject.IRepository(Of SampleVBProject.Customer).GetAll() As System.Collections.Generic.List(Of SampleVBProject.Customer)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "CustomerService.vb",
+      "line": 25
+    },
+    {
+      "source": "SampleVBProject.CustomerService.GetAllActive() As System.Collections.Generic.List(Of SampleVBProject.Customer)",
+      "target": "System.Collections.Generic.IEnumerable(Of SampleVBProject.Customer).ToList() As System.Collections.Generic.List(Of SampleVBProject.Customer)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "CustomerService.vb",
+      "line": 26
+    },
+    {
+      "source": "SampleVBProject.CustomerService",
+      "target": "System.Linq.Enumerable",
+      "type": "Uses",
+      "label": "uses",
+      "file": "CustomerService.vb",
+      "line": 26
+    },
+    {
+      "source": "SampleVBProject.CustomerService.GetAllActive() As System.Collections.Generic.List(Of SampleVBProject.Customer)",
+      "target": "System.Collections.Generic.IEnumerable(Of SampleVBProject.Customer).Where(System.Func(Of SampleVBProject.Customer, System.Boolean)) As System.Collections.Generic.IEnumerable(Of SampleVBProject.Customer)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "CustomerService.vb",
+      "line": 26
+    },
+    {
+      "source": "SampleVBProject.CustomerService.GetAllActive() As System.Collections.Generic.List(Of SampleVBProject.Customer)",
+      "target": "SampleVBProject.Customer.IsActive As System.Boolean",
+      "type": "Reads",
+      "label": "reads",
+      "file": "CustomerService.vb",
+      "line": 26
+    },
+    {
+      "source": "SampleVBProject.CustomerService.DeactivateCustomer(System.Int32)",
+      "target": "SampleVBProject.IRepository(Of SampleVBProject.Customer).GetById(System.Int32) As SampleVBProject.Customer",
+      "type": "Calls",
+      "label": "calls",
+      "file": "CustomerService.vb",
+      "line": 30
+    },
+    {
+      "source": "SampleVBProject.CustomerService.DeactivateCustomer(System.Int32)",
+      "target": "SampleVBProject.IRepository(Of SampleVBProject.Customer).Save(SampleVBProject.Customer)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "CustomerService.vb",
+      "line": 33
+    },
+    {
+      "source": "SampleVBProject.CustomerService.DeactivateCustomer(System.Int32)",
+      "target": "SampleVBProject.ILogger.LogInfo(System.String)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "CustomerService.vb",
+      "line": 34
+    },
+    {
+      "source": "SampleVBProject.CustomerService.DeactivateCustomer(System.Int32)",
+      "target": "SampleVBProject.Customer.IsActive As System.Boolean",
+      "type": "Writes",
+      "label": "writes",
+      "file": "CustomerService.vb",
+      "line": 32
+    },
+    {
+      "source": "SampleVBProject.CustomerService",
+      "target": "SampleVBProject.IRepository(Of SampleVBProject.Customer)",
+      "type": "Injects",
+      "label": "injects (repository)",
+      "file": "CustomerService.vb",
+      "line": 5
+    },
+    {
+      "source": "SampleVBProject.CustomerService.New(SampleVBProject.IRepository(Of SampleVBProject.Customer), SampleVBProject.ILogger)",
+      "target": "SampleVBProject.CustomerService._repository As SampleVBProject.IRepository(Of SampleVBProject.Customer)",
+      "type": "Writes",
+      "label": "writes",
+      "file": "CustomerService.vb",
+      "line": 6
+    },
+    {
+      "source": "SampleVBProject.CustomerService",
+      "target": "SampleVBProject.ILogger",
+      "type": "Injects",
+      "label": "injects (logger)",
+      "file": "CustomerService.vb",
+      "line": 5
+    },
+    {
+      "source": "SampleVBProject.CustomerService.New(SampleVBProject.IRepository(Of SampleVBProject.Customer), SampleVBProject.ILogger)",
+      "target": "SampleVBProject.CustomerService._logger As SampleVBProject.ILogger",
+      "type": "Writes",
+      "label": "writes",
+      "file": "CustomerService.vb",
+      "line": 7
+    },
+    {
+      "source": "SampleVBProject.CustomerService.GetCustomer(System.Int32) As SampleVBProject.Customer",
+      "target": "local:CustomerService.vb:11:customer",
+      "type": "Declares",
+      "label": "declares",
+      "file": "CustomerService.vb",
+      "line": 11
+    },
+    {
+      "source": "SampleVBProject.CustomerService.GetCustomer(System.Int32) As SampleVBProject.Customer",
+      "target": "SampleVBProject.CustomerService._repository As SampleVBProject.IRepository(Of SampleVBProject.Customer)",
+      "type": "Reads",
+      "label": "reads",
+      "file": "CustomerService.vb",
+      "line": 11
+    },
+    {
+      "source": "SampleVBProject.CustomerService.RegisterCustomer(System.String, System.String)",
+      "target": "local:CustomerService.vb:19:newCustomer",
+      "type": "Declares",
+      "label": "declares",
+      "file": "CustomerService.vb",
+      "line": 19
+    },
+    {
+      "source": "SampleVBProject.CustomerService.GetAllActive() As System.Collections.Generic.List(Of SampleVBProject.Customer)",
+      "target": "local:CustomerService.vb:25:all",
+      "type": "Declares",
+      "label": "declares",
+      "file": "CustomerService.vb",
+      "line": 25
+    },
+    {
+      "source": "SampleVBProject.CustomerService.GetAllActive() As System.Collections.Generic.List(Of SampleVBProject.Customer)",
+      "target": "SampleVBProject.CustomerService._repository As SampleVBProject.IRepository(Of SampleVBProject.Customer)",
+      "type": "Reads",
+      "label": "reads",
+      "file": "CustomerService.vb",
+      "line": 25
+    },
+    {
+      "source": "SampleVBProject.CustomerService.DeactivateCustomer(System.Int32)",
+      "target": "local:CustomerService.vb:30:customer",
+      "type": "Declares",
+      "label": "declares",
+      "file": "CustomerService.vb",
+      "line": 30
+    },
+    {
+      "source": "SampleVBProject.CustomerService.DeactivateCustomer(System.Int32)",
+      "target": "SampleVBProject.CustomerService._repository As SampleVBProject.IRepository(Of SampleVBProject.Customer)",
+      "type": "Reads",
+      "label": "reads",
+      "file": "CustomerService.vb",
+      "line": 30
+    },
+    {
+      "source": "SampleVBProject.CustomerService.GetCustomer(System.Int32) As SampleVBProject.Customer",
+      "target": "SampleVBProject.Customer",
+      "type": "Returns",
+      "label": "returns",
+      "file": "CustomerService.vb",
+      "line": 10
+    },
+    {
+      "source": "SampleVBProject.Program.Main(System.String())",
+      "target": "SampleVBProject.CustomerService.RegisterCustomer(System.String, System.String)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "Program.vb",
+      "line": 10
+    },
+    {
+      "source": "SampleVBProject.Program",
+      "target": "SampleVBProject.CustomerService",
+      "type": "Uses",
+      "label": "uses",
+      "file": "Program.vb",
+      "line": 10
+    },
+    {
+      "source": "SampleVBProject.Program.Main(System.String())",
+      "target": "SampleVBProject.CustomerService.GetAllActive() As System.Collections.Generic.List(Of SampleVBProject.Customer)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "Program.vb",
+      "line": 14
+    },
+    {
+      "source": "SampleVBProject.Program.Main(System.String())",
+      "target": "System.Console.WriteLine(System.String)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "Program.vb",
+      "line": 16
+    },
+    {
+      "source": "SampleVBProject.Program",
+      "target": "System.Console",
+      "type": "Uses",
+      "label": "uses",
+      "file": "Program.vb",
+      "line": 16
+    },
+    {
+      "source": "SampleVBProject.Program.Main(System.String())",
+      "target": "SampleVBProject.Customer.GetDisplayName() As System.String",
+      "type": "Calls",
+      "label": "calls",
+      "file": "Program.vb",
+      "line": 16
+    },
+    {
+      "source": "SampleVBProject.Program",
+      "target": "SampleVBProject.Customer",
+      "type": "Uses",
+      "label": "uses",
+      "file": "Program.vb",
+      "line": 16
+    },
+    {
+      "source": "SampleVBProject.Program.Main(System.String())",
+      "target": "SampleVBProject.CustomerService.DeactivateCustomer(System.Int32)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "Program.vb",
+      "line": 20
+    },
+    {
+      "source": "SampleVBProject.Program.Main(System.String())",
+      "target": "SampleVBProject.Order.AddItem(SampleVBProject.OrderItem)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "Program.vb",
+      "line": 29
+    },
+    {
+      "source": "SampleVBProject.Program",
+      "target": "SampleVBProject.Order",
+      "type": "Uses",
+      "label": "uses",
+      "file": "Program.vb",
+      "line": 29
+    },
+    {
+      "source": "SampleVBProject.Program.Main(System.String())",
+      "target": "SampleVBProject.Order.CustomerId As System.Int32",
+      "type": "Writes",
+      "label": "writes",
+      "file": "Program.vb",
+      "line": 24
+    },
+    {
+      "source": "SampleVBProject.Program.Main(System.String())",
+      "target": "SampleVBProject.OrderItem.ProductName As System.String",
+      "type": "Writes",
+      "label": "writes",
+      "file": "Program.vb",
+      "line": 26
+    },
+    {
+      "source": "SampleVBProject.Program",
+      "target": "SampleVBProject.OrderItem",
+      "type": "Uses",
+      "label": "uses",
+      "file": "Program.vb",
+      "line": 26
+    },
+    {
+      "source": "SampleVBProject.Program.Main(System.String())",
+      "target": "SampleVBProject.OrderItem.Price As System.Decimal",
+      "type": "Writes",
+      "label": "writes",
+      "file": "Program.vb",
+      "line": 27
+    },
+    {
+      "source": "SampleVBProject.Program.Main(System.String())",
+      "target": "SampleVBProject.OrderItem.Quantity As System.Int32",
+      "type": "Writes",
+      "label": "writes",
+      "file": "Program.vb",
+      "line": 28
+    },
+    {
+      "source": "SampleVBProject.Program.Main(System.String())",
+      "target": "SampleVBProject.Order.Total As System.Decimal",
+      "type": "Reads",
+      "label": "reads",
+      "file": "Program.vb",
+      "line": 31
+    },
+    {
+      "source": "SampleVBProject.Program.Main(System.String())",
+      "target": "SampleVBProject.ConsoleLogger.New(System.String)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "Program.vb",
+      "line": 5
+    },
+    {
+      "source": "SampleVBProject.Program",
+      "target": "SampleVBProject.ConsoleLogger",
+      "type": "Uses",
+      "label": "uses",
+      "file": "Program.vb",
+      "line": 5
+    },
+    {
+      "source": "SampleVBProject.Program.Main(System.String())",
+      "target": "SampleVBProject.CustomerRepository.New(SampleVBProject.ILogger)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "Program.vb",
+      "line": 6
+    },
+    {
+      "source": "SampleVBProject.Program",
+      "target": "SampleVBProject.CustomerRepository",
+      "type": "Uses",
+      "label": "uses",
+      "file": "Program.vb",
+      "line": 6
+    },
+    {
+      "source": "SampleVBProject.Program.Main(System.String())",
+      "target": "SampleVBProject.CustomerService.New(SampleVBProject.IRepository(Of SampleVBProject.Customer), SampleVBProject.ILogger)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "Program.vb",
+      "line": 7
+    },
+    {
+      "source": "SampleVBProject.Program.Main(System.String())",
+      "target": "SampleVBProject.Order.New()",
+      "type": "Calls",
+      "label": "calls",
+      "file": "Program.vb",
+      "line": 23
+    },
+    {
+      "source": "SampleVBProject.Program.Main(System.String())",
+      "target": "SampleVBProject.OrderItem.New()",
+      "type": "Calls",
+      "label": "calls",
+      "file": "Program.vb",
+      "line": 25
+    },
+    {
+      "source": "SampleVBProject.Program.Main(System.String())",
+      "target": "local:Program.vb:5:logger",
+      "type": "Declares",
+      "label": "declares",
+      "file": "Program.vb",
+      "line": 5
+    },
+    {
+      "source": "SampleVBProject.Program",
+      "target": "SampleVBProject.ILogger",
+      "type": "Uses",
+      "label": "uses",
+      "file": "Program.vb",
+      "line": 5
+    },
+    {
+      "source": "SampleVBProject.Program.Main(System.String())",
+      "target": "local:Program.vb:6:repo",
+      "type": "Declares",
+      "label": "declares",
+      "file": "Program.vb",
+      "line": 6
+    },
+    {
+      "source": "SampleVBProject.Program.Main(System.String())",
+      "target": "local:Program.vb:7:service",
+      "type": "Declares",
+      "label": "declares",
+      "file": "Program.vb",
+      "line": 7
+    },
+    {
+      "source": "SampleVBProject.Program.Main(System.String())",
+      "target": "local:Program.vb:14:active",
+      "type": "Declares",
+      "label": "declares",
+      "file": "Program.vb",
+      "line": 14
+    },
+    {
+      "source": "SampleVBProject.Program.Main(System.String())",
+      "target": "service",
+      "type": "Reads",
+      "label": "reads",
+      "file": "Program.vb",
+      "line": 14
+    },
+    {
+      "source": "SampleVBProject.Program.Main(System.String())",
+      "target": "local:Program.vb:23:order",
+      "type": "Declares",
+      "label": "declares",
+      "file": "Program.vb",
+      "line": 23
+    },
+    {
+      "source": "SampleVBProject.Program.Main(System.String())",
+      "target": "local:Program.vb:25:item",
+      "type": "Declares",
+      "label": "declares",
+      "file": "Program.vb",
+      "line": 25
+    }
+  ],
+  "entry_points": [
+    "SampleVBProject.Program.Main(System.String())"
+  ],
+  "class_hierarchy": [
+    {
+      "class": "SampleVBProject.ConsoleLogger",
+      "interfaces": [
+        "SampleVBProject.ILogger"
+      ]
+    },
+    {
+      "class": "SampleVBProject.Customer",
+      "interfaces": []
+    },
+    {
+      "class": "SampleVBProject.Order",
+      "interfaces": []
+    },
+    {
+      "class": "SampleVBProject.OrderItem",
+      "interfaces": []
+    },
+    {
+      "class": "SampleVBProject.CustomerRepository",
+      "interfaces": [
+        "SampleVBProject.IRepository(Of SampleVBProject.Customer)"
+      ]
+    },
+    {
+      "class": "SampleVBProject.CustomerService",
+      "interfaces": []
+    }
+  ]
+}

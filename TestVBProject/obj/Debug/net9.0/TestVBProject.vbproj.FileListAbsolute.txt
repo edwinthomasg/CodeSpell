@@ -1,0 +1,14 @@
+D:\soft-spell\analyser-vb\TestVBProject\bin\Debug\net9.0\TestVBProject.exe
+D:\soft-spell\analyser-vb\TestVBProject\bin\Debug\net9.0\TestVBProject.deps.json
+D:\soft-spell\analyser-vb\TestVBProject\bin\Debug\net9.0\TestVBProject.runtimeconfig.json
+D:\soft-spell\analyser-vb\TestVBProject\bin\Debug\net9.0\TestVBProject.dll
+D:\soft-spell\analyser-vb\TestVBProject\bin\Debug\net9.0\TestVBProject.pdb
+D:\soft-spell\analyser-vb\TestVBProject\obj\Debug\net9.0\TestVBProject.GeneratedMSBuildEditorConfig.editorconfig
+D:\soft-spell\analyser-vb\TestVBProject\obj\Debug\net9.0\TestVBProject.AssemblyInfoInputs.cache
+D:\soft-spell\analyser-vb\TestVBProject\obj\Debug\net9.0\TestVBProject.AssemblyInfo.vb
+D:\soft-spell\analyser-vb\TestVBProject\obj\Debug\net9.0\TestVBProject.vbproj.CoreCompileInputs.cache
+D:\soft-spell\analyser-vb\TestVBProject\obj\Debug\net9.0\TestVBProject.dll
+D:\soft-spell\analyser-vb\TestVBProject\obj\Debug\net9.0\refint\TestVBProject.dll
+D:\soft-spell\analyser-vb\TestVBProject\obj\Debug\net9.0\TestVBProject.pdb
+D:\soft-spell\analyser-vb\TestVBProject\obj\Debug\net9.0\TestVBProject.genruntimeconfig.cache
+D:\soft-spell\analyser-vb\TestVBProject\obj\Debug\net9.0\ref\TestVBProject.dll

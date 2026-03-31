@@ -1,0 +1,599 @@
+{
+  "metadata": {
+    "project_path": "D:\\soft-spell\\analyser-vb\\TestVBProject\\TestVBProject.vbproj",
+    "language": "vb",
+    "analysis_mode": "dependency_graph",
+    "generated_at": "2026-03-30T12:18:02.5773752Z"
+  },
+  "summary": {
+    "total_nodes": 22,
+    "total_edges": 36
+  },
+  "nodes": [
+    {
+      "id": "TestVBProject.IUserRepository",
+      "name": "IUserRepository",
+      "qualified_name": "TestVBProject.IUserRepository",
+      "type": "Interface",
+      "file": "IUserRepository.vb",
+      "line": 1,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public",
+        "MustOverride"
+      ]
+    },
+    {
+      "id": "TestVBProject.Program",
+      "name": "Program",
+      "qualified_name": "TestVBProject.Program",
+      "type": "Module",
+      "file": "Program.vb",
+      "line": 1,
+      "is_entry_point": false,
+      "modifiers": [
+        "Friend",
+        "NotInheritable"
+      ]
+    },
+    {
+      "id": "TestVBProject.Program.Main(System.String())",
+      "name": "Main",
+      "qualified_name": "TestVBProject.Program.Main(System.String())",
+      "type": "Method",
+      "file": "Program.vb",
+      "line": 2,
+      "is_entry_point": true,
+      "modifiers": [
+        "Public",
+        "Shared"
+      ],
+      "containing_type": "TestVBProject.Program"
+    },
+    {
+      "id": "local:Program.vb:3:repo",
+      "name": "repo",
+      "qualified_name": "TestVBProject.Program.Main(System.String()).repo",
+      "type": "Variable",
+      "file": "Program.vb",
+      "line": 3,
+      "is_entry_point": false,
+      "modifiers": [],
+      "containing_type": "TestVBProject.Program.Main(System.String())"
+    },
+    {
+      "id": "local:Program.vb:4:service",
+      "name": "service",
+      "qualified_name": "TestVBProject.Program.Main(System.String()).service",
+      "type": "Variable",
+      "file": "Program.vb",
+      "line": 4,
+      "is_entry_point": false,
+      "modifiers": [],
+      "containing_type": "TestVBProject.Program.Main(System.String())"
+    },
+    {
+      "id": "local:Program.vb:8:user",
+      "name": "user",
+      "qualified_name": "TestVBProject.Program.Main(System.String()).user",
+      "type": "Variable",
+      "file": "Program.vb",
+      "line": 8,
+      "is_entry_point": false,
+      "modifiers": [],
+      "containing_type": "TestVBProject.Program.Main(System.String())"
+    },
+    {
+      "id": "TestVBProject.User",
+      "name": "User",
+      "qualified_name": "TestVBProject.User",
+      "type": "Class",
+      "file": "User.vb",
+      "line": 1,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ]
+    },
+    {
+      "id": "TestVBProject.User.Id As System.Int32",
+      "name": "Id",
+      "qualified_name": "TestVBProject.User.Id As System.Int32",
+      "type": "Property",
+      "file": "User.vb",
+      "line": 2,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "TestVBProject.User"
+    },
+    {
+      "id": "TestVBProject.User.Name As System.String",
+      "name": "Name",
+      "qualified_name": "TestVBProject.User.Name As System.String",
+      "type": "Property",
+      "file": "User.vb",
+      "line": 3,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "TestVBProject.User"
+    },
+    {
+      "id": "TestVBProject.User.Email As System.String",
+      "name": "Email",
+      "qualified_name": "TestVBProject.User.Email As System.String",
+      "type": "Property",
+      "file": "User.vb",
+      "line": 4,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "TestVBProject.User"
+    },
+    {
+      "id": "TestVBProject.UserRepository",
+      "name": "UserRepository",
+      "qualified_name": "TestVBProject.UserRepository",
+      "type": "Class",
+      "file": "UserRepository.vb",
+      "line": 1,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ]
+    },
+    {
+      "id": "TestVBProject.UserRepository.GetById(System.Int32) As TestVBProject.User",
+      "name": "GetById",
+      "qualified_name": "TestVBProject.UserRepository.GetById(System.Int32) As TestVBProject.User",
+      "type": "Method",
+      "file": "UserRepository.vb",
+      "line": 6,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "TestVBProject.UserRepository"
+    },
+    {
+      "id": "TestVBProject.UserRepository.Add(TestVBProject.User)",
+      "name": "Add",
+      "qualified_name": "TestVBProject.UserRepository.Add(TestVBProject.User)",
+      "type": "Method",
+      "file": "UserRepository.vb",
+      "line": 10,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "TestVBProject.UserRepository"
+    },
+    {
+      "id": "TestVBProject.UserRepository.Remove(System.Int32)",
+      "name": "Remove",
+      "qualified_name": "TestVBProject.UserRepository.Remove(System.Int32)",
+      "type": "Method",
+      "file": "UserRepository.vb",
+      "line": 14,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "TestVBProject.UserRepository"
+    },
+    {
+      "id": "TestVBProject.UserRepository._users As System.Collections.Generic.List(Of TestVBProject.User)",
+      "name": "_users",
+      "qualified_name": "TestVBProject.UserRepository._users As System.Collections.Generic.List(Of TestVBProject.User)",
+      "type": "Field",
+      "file": "UserRepository.vb",
+      "line": 4,
+      "is_entry_point": false,
+      "modifiers": [
+        "Private",
+        "ReadOnly"
+      ],
+      "containing_type": "TestVBProject.UserRepository"
+    },
+    {
+      "id": "local:UserRepository.vb:15:user",
+      "name": "user",
+      "qualified_name": "TestVBProject.UserRepository.Remove(System.Int32).user",
+      "type": "Variable",
+      "file": "UserRepository.vb",
+      "line": 15,
+      "is_entry_point": false,
+      "modifiers": [],
+      "containing_type": "TestVBProject.UserRepository.Remove(System.Int32)"
+    },
+    {
+      "id": "TestVBProject.UserService",
+      "name": "UserService",
+      "qualified_name": "TestVBProject.UserService",
+      "type": "Class",
+      "file": "UserService.vb",
+      "line": 1,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ]
+    },
+    {
+      "id": "TestVBProject.UserService.GetUser(System.Int32) As TestVBProject.User",
+      "name": "GetUser",
+      "qualified_name": "TestVBProject.UserService.GetUser(System.Int32) As TestVBProject.User",
+      "type": "Method",
+      "file": "UserService.vb",
+      "line": 8,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "TestVBProject.UserService"
+    },
+    {
+      "id": "TestVBProject.UserService.CreateUser(System.String, System.String)",
+      "name": "CreateUser",
+      "qualified_name": "TestVBProject.UserService.CreateUser(System.String, System.String)",
+      "type": "Method",
+      "file": "UserService.vb",
+      "line": 12,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "TestVBProject.UserService"
+    },
+    {
+      "id": "TestVBProject.UserService.New(TestVBProject.IUserRepository)",
+      "name": ".ctor",
+      "qualified_name": "TestVBProject.UserService.New(TestVBProject.IUserRepository)",
+      "type": "Constructor",
+      "file": "UserService.vb",
+      "line": 4,
+      "is_entry_point": false,
+      "modifiers": [
+        "Public"
+      ],
+      "containing_type": "TestVBProject.UserService"
+    },
+    {
+      "id": "TestVBProject.UserService._repo As TestVBProject.IUserRepository",
+      "name": "_repo",
+      "qualified_name": "TestVBProject.UserService._repo As TestVBProject.IUserRepository",
+      "type": "Field",
+      "file": "UserService.vb",
+      "line": 2,
+      "is_entry_point": false,
+      "modifiers": [
+        "Private",
+        "ReadOnly"
+      ],
+      "containing_type": "TestVBProject.UserService"
+    },
+    {
+      "id": "local:UserService.vb:13:user",
+      "name": "user",
+      "qualified_name": "TestVBProject.UserService.CreateUser(System.String, System.String).user",
+      "type": "Variable",
+      "file": "UserService.vb",
+      "line": 13,
+      "is_entry_point": false,
+      "modifiers": [],
+      "containing_type": "TestVBProject.UserService.CreateUser(System.String, System.String)"
+    }
+  ],
+  "edges": [
+    {
+      "source": "TestVBProject.Program.Main(System.String())",
+      "target": "TestVBProject.UserService.CreateUser(System.String, System.String)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "Program.vb",
+      "line": 6
+    },
+    {
+      "source": "TestVBProject.Program",
+      "target": "TestVBProject.UserService",
+      "type": "Uses",
+      "label": "uses",
+      "file": "Program.vb",
+      "line": 6
+    },
+    {
+      "source": "TestVBProject.Program.Main(System.String())",
+      "target": "TestVBProject.UserService.GetUser(System.Int32) As TestVBProject.User",
+      "type": "Calls",
+      "label": "calls",
+      "file": "Program.vb",
+      "line": 8
+    },
+    {
+      "source": "TestVBProject.Program.Main(System.String())",
+      "target": "System.Console.WriteLine(System.String)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "Program.vb",
+      "line": 10
+    },
+    {
+      "source": "TestVBProject.Program",
+      "target": "System.Console",
+      "type": "Uses",
+      "label": "uses",
+      "file": "Program.vb",
+      "line": 10
+    },
+    {
+      "source": "TestVBProject.Program.Main(System.String())",
+      "target": "TestVBProject.User.Name As System.String",
+      "type": "Reads",
+      "label": "reads",
+      "file": "Program.vb",
+      "line": 10
+    },
+    {
+      "source": "TestVBProject.Program",
+      "target": "TestVBProject.User",
+      "type": "Uses",
+      "label": "uses",
+      "file": "Program.vb",
+      "line": 10
+    },
+    {
+      "source": "TestVBProject.Program.Main(System.String())",
+      "target": "TestVBProject.UserRepository.New()",
+      "type": "Calls",
+      "label": "calls",
+      "file": "Program.vb",
+      "line": 3
+    },
+    {
+      "source": "TestVBProject.Program",
+      "target": "TestVBProject.UserRepository",
+      "type": "Uses",
+      "label": "uses",
+      "file": "Program.vb",
+      "line": 3
+    },
+    {
+      "source": "TestVBProject.Program.Main(System.String())",
+      "target": "TestVBProject.UserService.New(TestVBProject.IUserRepository)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "Program.vb",
+      "line": 4
+    },
+    {
+      "source": "TestVBProject.Program.Main(System.String())",
+      "target": "local:Program.vb:3:repo",
+      "type": "Declares",
+      "label": "declares",
+      "file": "Program.vb",
+      "line": 3
+    },
+    {
+      "source": "TestVBProject.Program.Main(System.String())",
+      "target": "local:Program.vb:4:service",
+      "type": "Declares",
+      "label": "declares",
+      "file": "Program.vb",
+      "line": 4
+    },
+    {
+      "source": "TestVBProject.Program.Main(System.String())",
+      "target": "local:Program.vb:8:user",
+      "type": "Declares",
+      "label": "declares",
+      "file": "Program.vb",
+      "line": 8
+    },
+    {
+      "source": "TestVBProject.Program.Main(System.String())",
+      "target": "service",
+      "type": "Reads",
+      "label": "reads",
+      "file": "Program.vb",
+      "line": 8
+    },
+    {
+      "source": "TestVBProject.UserRepository",
+      "target": "TestVBProject.IUserRepository",
+      "type": "Implements",
+      "label": "implements",
+      "file": "UserRepository.vb",
+      "line": 1
+    },
+    {
+      "source": "TestVBProject.UserRepository.GetById(System.Int32) As TestVBProject.User",
+      "target": "System.Collections.Generic.IEnumerable(Of TestVBProject.User).FirstOrDefault(System.Func(Of TestVBProject.User, System.Boolean)) As TestVBProject.User",
+      "type": "Calls",
+      "label": "calls",
+      "file": "UserRepository.vb",
+      "line": 7
+    },
+    {
+      "source": "TestVBProject.UserRepository",
+      "target": "System.Linq.Enumerable",
+      "type": "Uses",
+      "label": "uses",
+      "file": "UserRepository.vb",
+      "line": 7
+    },
+    {
+      "source": "TestVBProject.UserRepository.GetById(System.Int32) As TestVBProject.User",
+      "target": "TestVBProject.User.Id As System.Int32",
+      "type": "Reads",
+      "label": "reads",
+      "file": "UserRepository.vb",
+      "line": 7
+    },
+    {
+      "source": "TestVBProject.UserRepository",
+      "target": "TestVBProject.User",
+      "type": "Uses",
+      "label": "uses",
+      "file": "UserRepository.vb",
+      "line": 7
+    },
+    {
+      "source": "TestVBProject.UserRepository.Add(TestVBProject.User)",
+      "target": "System.Collections.Generic.List(Of TestVBProject.User).Add(TestVBProject.User)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "UserRepository.vb",
+      "line": 11
+    },
+    {
+      "source": "TestVBProject.UserRepository",
+      "target": "System.Collections.Generic.List(Of TestVBProject.User)",
+      "type": "Uses",
+      "label": "uses",
+      "file": "UserRepository.vb",
+      "line": 11
+    },
+    {
+      "source": "TestVBProject.UserRepository.Remove(System.Int32)",
+      "target": "TestVBProject.UserRepository.GetById(System.Int32) As TestVBProject.User",
+      "type": "Calls",
+      "label": "calls",
+      "file": "UserRepository.vb",
+      "line": 15
+    },
+    {
+      "source": "TestVBProject.UserRepository.Remove(System.Int32)",
+      "target": "System.Collections.Generic.List(Of TestVBProject.User).Remove(TestVBProject.User) As System.Boolean",
+      "type": "Calls",
+      "label": "calls",
+      "file": "UserRepository.vb",
+      "line": 17
+    },
+    {
+      "source": "TestVBProject.UserRepository.Remove(System.Int32)",
+      "target": "local:UserRepository.vb:15:user",
+      "type": "Declares",
+      "label": "declares",
+      "file": "UserRepository.vb",
+      "line": 15
+    },
+    {
+      "source": "TestVBProject.UserRepository.GetById(System.Int32) As TestVBProject.User",
+      "target": "TestVBProject.User",
+      "type": "Returns",
+      "label": "returns",
+      "file": "UserRepository.vb",
+      "line": 6
+    },
+    {
+      "source": "TestVBProject.UserService.GetUser(System.Int32) As TestVBProject.User",
+      "target": "TestVBProject.IUserRepository.GetById(System.Int32) As TestVBProject.User",
+      "type": "Calls",
+      "label": "calls",
+      "file": "UserService.vb",
+      "line": 9
+    },
+    {
+      "source": "TestVBProject.UserService",
+      "target": "TestVBProject.IUserRepository",
+      "type": "Uses",
+      "label": "uses",
+      "file": "UserService.vb",
+      "line": 9
+    },
+    {
+      "source": "TestVBProject.UserService.CreateUser(System.String, System.String)",
+      "target": "TestVBProject.IUserRepository.Add(TestVBProject.User)",
+      "type": "Calls",
+      "label": "calls",
+      "file": "UserService.vb",
+      "line": 16
+    },
+    {
+      "source": "TestVBProject.UserService.CreateUser(System.String, System.String)",
+      "target": "TestVBProject.User.Name As System.String",
+      "type": "Writes",
+      "label": "writes",
+      "file": "UserService.vb",
+      "line": 14
+    },
+    {
+      "source": "TestVBProject.UserService",
+      "target": "TestVBProject.User",
+      "type": "Uses",
+      "label": "uses",
+      "file": "UserService.vb",
+      "line": 14
+    },
+    {
+      "source": "TestVBProject.UserService.CreateUser(System.String, System.String)",
+      "target": "TestVBProject.User.Email As System.String",
+      "type": "Writes",
+      "label": "writes",
+      "file": "UserService.vb",
+      "line": 15
+    },
+    {
+      "source": "TestVBProject.UserService.CreateUser(System.String, System.String)",
+      "target": "TestVBProject.User.New()",
+      "type": "Calls",
+      "label": "calls",
+      "file": "UserService.vb",
+      "line": 13
+    },
+    {
+      "source": "TestVBProject.UserService",
+      "target": "TestVBProject.IUserRepository",
+      "type": "Injects",
+      "label": "injects (repo)",
+      "file": "UserService.vb",
+      "line": 4
+    },
+    {
+      "source": "TestVBProject.UserService.New(TestVBProject.IUserRepository)",
+      "target": "TestVBProject.UserService._repo As TestVBProject.IUserRepository",
+      "type": "Writes",
+      "label": "writes",
+      "file": "UserService.vb",
+      "line": 5
+    },
+    {
+      "source": "TestVBProject.UserService.CreateUser(System.String, System.String)",
+      "target": "local:UserService.vb:13:user",
+      "type": "Declares",
+      "label": "declares",
+      "file": "UserService.vb",
+      "line": 13
+    },
+    {
+      "source": "TestVBProject.UserService.GetUser(System.Int32) As TestVBProject.User",
+      "target": "TestVBProject.User",
+      "type": "Returns",
+      "label": "returns",
+      "file": "UserService.vb",
+      "line": 8
+    }
+  ],
+  "entry_points": [
+    "TestVBProject.Program.Main(System.String())"
+  ],
+  "class_hierarchy": [
+    {
+      "class": "TestVBProject.User",
+      "interfaces": []
+    },
+    {
+      "class": "TestVBProject.UserRepository",
+      "interfaces": [
+        "TestVBProject.IUserRepository"
+      ]
+    },
+    {
+      "class": "TestVBProject.UserService",
+      "interfaces": []
+    }
+  ]
+}

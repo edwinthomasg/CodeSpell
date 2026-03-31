@@ -1,0 +1,14 @@
+D:\soft-spell\analyser-vb\SampleVBProject\bin\Debug\net9.0\SampleVBProject.exe
+D:\soft-spell\analyser-vb\SampleVBProject\bin\Debug\net9.0\SampleVBProject.deps.json
+D:\soft-spell\analyser-vb\SampleVBProject\bin\Debug\net9.0\SampleVBProject.runtimeconfig.json
+D:\soft-spell\analyser-vb\SampleVBProject\bin\Debug\net9.0\SampleVBProject.dll
+D:\soft-spell\analyser-vb\SampleVBProject\bin\Debug\net9.0\SampleVBProject.pdb
+D:\soft-spell\analyser-vb\SampleVBProject\obj\Debug\net9.0\SampleVBProject.GeneratedMSBuildEditorConfig.editorconfig
+D:\soft-spell\analyser-vb\SampleVBProject\obj\Debug\net9.0\SampleVBProject.AssemblyInfoInputs.cache
+D:\soft-spell\analyser-vb\SampleVBProject\obj\Debug\net9.0\SampleVBProject.AssemblyInfo.vb
+D:\soft-spell\analyser-vb\SampleVBProject\obj\Debug\net9.0\SampleVBProject.vbproj.CoreCompileInputs.cache
+D:\soft-spell\analyser-vb\SampleVBProject\obj\Debug\net9.0\SampleVBProject.dll
+D:\soft-spell\analyser-vb\SampleVBProject\obj\Debug\net9.0\refint\SampleVBProject.dll
+D:\soft-spell\analyser-vb\SampleVBProject\obj\Debug\net9.0\SampleVBProject.pdb
+D:\soft-spell\analyser-vb\SampleVBProject\obj\Debug\net9.0\SampleVBProject.genruntimeconfig.cache
+D:\soft-spell\analyser-vb\SampleVBProject\obj\Debug\net9.0\ref\SampleVBProject.dll
